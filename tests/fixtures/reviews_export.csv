@@ -1,0 +1,8 @@
+﻿ID;Stars;Review Text;Posted;Reviewer Name
+r-1;5;Great app for mutual funds;2026-11-20 10:00:00;Fixture Name A
+r-2;2;UPI payment failed twice today;2026-11-19;Fixture Name B
+r-3;six;Bad rating value row;2026-11-18;Fixture Name C
+r-4;4;Bad date row;not-a-date;Fixture Name D
+r-5;3;Out of window row;2025-01-01;Fixture Name E
+
+r-6;1;Charges are too high on F&O;19/11/2026 14:30;Fixture Name F

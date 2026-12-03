@@ -1,0 +1,616 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Intelligence — Themes &amp; Insights</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#ADC6FF',
+        'on-primary': '#002E6A',
+        'primary-container': '#4D8EFF',
+        'on-primary-container': '#001C46',
+        'secondary': '#B1C6F9',
+        'on-secondary': '#182F59',
+        'secondary-container': '#304671',
+        'on-secondary-container': '#9FB5E7',
+        'tertiary': '#FFB786',
+        'on-tertiary': '#502400',
+        'tertiary-container': '#DF7412',
+        'on-tertiary-container': '#351600',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'positive': '#34D399',
+        'on-positive': '#022C22',
+        'positive-container': '#064E3B',
+        'on-positive-container': '#A7F3D0',
+        'neutral-sentiment': '#FBBF24',
+        'on-neutral-sentiment': '#451A03',
+        'neutral-sentiment-container': '#78350F',
+        'on-neutral-sentiment-container': '#FDE68A',
+        'negative': '#FB7185',
+        'on-negative': '#4C0519',
+        'negative-container': '#881337',
+        'on-negative-container': '#FECDD3',
+        'background': '#10131A',
+        'on-background': '#E1E2EC',
+        'surface': '#10131A',
+        'surface-dim': '#10131A',
+        'surface-bright': '#363941',
+        'surface-container-lowest': '#0B0E15',
+        'surface-container-low': '#191B23',
+        'surface-container': '#1D2027',
+        'surface-container-high': '#272A31',
+        'surface-container-highest': '#32353C',
+        'on-surface': '#E1E2EC',
+        'surface-variant': '#424754',
+        'on-surface-variant': '#C2C6D6',
+        'outline': '#8C909F',
+        'outline-variant': '#424754',
+        'inverse-surface': '#E1E2EC',
+        'inverse-on-surface': '#2E3038',
+        'inverse-primary': '#005AC2',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-sm': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Left Sidebar Navigation -->
+    <aside class="w-60 shrink-0 min-h-[1024px] bg-surface-container-lowest border-r border-outline-variant flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+        <a href="../overview/Overview.html" class="flex items-center gap-gutter-md px-gutter-sm py-gutter-xs rounded hover:bg-surface-container-low transition-colors duration-state-change">
+          <div class="w-8 h-8 rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12h4l3-7 4 14 3-7h4"></path>
+            </svg>
+          </div>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface leading-tight">Review Intelligence</span>
+        </a>
+
+        <nav aria-label="Primary" class="flex flex-col gap-gutter-xs">
+          <a href="../overview/Overview.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface border border-transparent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Overview</span>
+          </a>
+          <a href="../themes-insights/ThemesInsights.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-surface-container-high text-primary border border-outline-variant">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">category</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Themes &amp; Insights</span>
+          </a>
+          <a href="../review-analytics/ReviewAnalytics.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface border border-transparent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Review Analytics</span>
+          </a>
+          <a href="../weekly-trends/WeeklyTrends.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface border border-transparent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">timeline</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Weekly Trends</span>
+          </a>
+          <a href="../reports-exports/ReportsExports.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface border border-transparent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Reports &amp; Exports</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-lg border-t border-outline-variant">
+        <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Illustrative Dataset</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-outline">Sample metrics &amp; quotes for FinFlow (Play Store).</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 flex flex-col min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <header class="h-16 bg-surface-container-lowest border-b border-outline-variant px-gutter-xl flex items-center justify-between gap-gutter-lg shrink-0">
+        <div class="flex items-center gap-gutter-lg min-w-0">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded bg-secondary-container text-on-secondary-container border border-outline-variant flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_balance_wallet</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-tight">FinFlow</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline">Google Play Store · com.finflow.app</span>
+            </div>
+          </div>
+
+          <div class="h-5 w-px bg-outline-variant" aria-hidden="true"></div>
+
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded bg-surface-container border border-outline-variant">
+            <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">date_range</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">12-Week Window:</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">Sep 9 – Dec 1, 2026</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-lg shrink-0">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline tabular-nums">Updated Dec 2, 2026 · 00:10</span>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">refresh</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Run Analysis</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl max-w-[1440px] w-full">
+        <div class="flex items-end justify-between gap-gutter-lg">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Themes &amp; Insights</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-gutter-xs">
+              Deep dive into the top 5 recurring themes across 10,850 processed reviews, with sentiment breakdown, weekly trend, and verbatim customer evidence.
+            </p>
+          </div>
+        </div>
+
+        <!-- Theme Distribution Comparison Chart -->
+        <section aria-labelledby="dist-heading" class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between gap-gutter-md">
+            <div>
+              <h2 id="dist-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Theme Distribution &amp; Sentiment Mix</h2>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">Relative prominence of each theme within processed reviews (7,375 theme-tagged reviews; remaining 3,475 general)</p>
+            </div>
+            <div class="flex items-center gap-gutter-lg">
+              <div class="flex items-center gap-gutter-xs"><span class="w-2.5 h-2.5 rounded-sm bg-negative" aria-hidden="true"></span><span class="text-label-sm font-label text-on-surface-variant">Negative</span></div>
+              <div class="flex items-center gap-gutter-xs"><span class="w-2.5 h-2.5 rounded-sm bg-neutral-sentiment" aria-hidden="true"></span><span class="text-label-sm font-label text-on-surface-variant">Neutral</span></div>
+              <div class="flex items-center gap-gutter-xs"><span class="w-2.5 h-2.5 rounded-sm bg-positive" aria-hidden="true"></span><span class="text-label-sm font-label text-on-surface-variant">Positive</span></div>
+            </div>
+          </header>
+
+          <div class="grid grid-cols-1 gap-gutter-sm">
+            <!-- Bar Row 1 -->
+            <div class="grid grid-cols-12 items-center gap-gutter-md">
+              <span class="col-span-2 font-title text-title-md text-on-surface">1. Payment Failures</span>
+              <div class="col-span-8 h-6 bg-surface-container rounded overflow-hidden flex border border-outline-variant">
+                <div class="bg-negative h-full" style="width: 60.8%;" title="Negative: 78%"></div>
+                <div class="bg-neutral-sentiment h-full" style="width: 9.4%;" title="Neutral: 12%"></div>
+                <div class="bg-positive h-full" style="width: 7.8%;" title="Positive: 10%"></div>
+              </div>
+              <span class="col-span-2 text-right font-mono text-mono-sm text-on-surface tabular-nums">2,140 · 19.7%</span>
+            </div>
+            <!-- Bar Row 2 -->
+            <div class="grid grid-cols-12 items-center gap-gutter-md">
+              <span class="col-span-2 font-title text-title-md text-on-surface">2. Login Issues</span>
+              <div class="col-span-8 h-6 bg-surface-container rounded overflow-hidden flex border border-outline-variant">
+                <div class="bg-negative h-full" style="width: 44.0%;" title="Negative: 71%"></div>
+                <div class="bg-neutral-sentiment h-full" style="width: 9.9%;" title="Neutral: 16%"></div>
+                <div class="bg-positive h-full" style="width: 8.1%;" title="Positive: 13%"></div>
+              </div>
+              <span class="col-span-2 text-right font-mono text-mono-sm text-on-surface tabular-nums">1,680 · 15.5%</span>
+            </div>
+            <!-- Bar Row 3 -->
+            <div class="grid grid-cols-12 items-center gap-gutter-md">
+              <span class="col-span-2 font-title text-title-md text-on-surface">3. App Performance</span>
+              <div class="col-span-8 h-6 bg-surface-container rounded overflow-hidden flex border border-outline-variant">
+                <div class="bg-negative h-full" style="width: 23.1%;" title="Negative: 42%"></div>
+                <div class="bg-neutral-sentiment h-full" style="width: 17.0%;" title="Neutral: 31%"></div>
+                <div class="bg-positive h-full" style="width: 14.9%;" title="Positive: 27%"></div>
+              </div>
+              <span class="col-span-2 text-right font-mono text-mono-sm text-on-surface tabular-nums">1,490 · 13.7%</span>
+            </div>
+            <!-- Bar Row 4 -->
+            <div class="grid grid-cols-12 items-center gap-gutter-md">
+              <span class="col-span-2 font-title text-title-md text-on-surface">4. Customer Support</span>
+              <div class="col-span-8 h-6 bg-surface-container rounded overflow-hidden flex border border-outline-variant">
+                <div class="bg-negative h-full" style="width: 26.2%;" title="Negative: 64%"></div>
+                <div class="bg-neutral-sentiment h-full" style="width: 7.4%;" title="Neutral: 18%"></div>
+                <div class="bg-positive h-full" style="width: 7.4%;" title="Positive: 18%"></div>
+              </div>
+              <span class="col-span-2 text-right font-mono text-mono-sm text-on-surface tabular-nums">1,120 · 10.3%</span>
+            </div>
+            <!-- Bar Row 5 -->
+            <div class="grid grid-cols-12 items-center gap-gutter-md">
+              <span class="col-span-2 font-title text-title-md text-on-surface">5. Feature Requests</span>
+              <div class="col-span-8 h-6 bg-surface-container rounded overflow-hidden flex border border-outline-variant">
+                <div class="bg-negative h-full" style="width: 4.9%;" title="Negative: 14%"></div>
+                <div class="bg-neutral-sentiment h-full" style="width: 9.8%;" title="Neutral: 28%"></div>
+                <div class="bg-positive h-full" style="width: 20.3%;" title="Positive: 58%"></div>
+              </div>
+              <span class="col-span-2 text-right font-mono text-mono-sm text-on-surface tabular-nums">945 · 8.7%</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- Expandable Theme Detail Cards -->
+        <section aria-labelledby="theme-cards-heading" class="flex flex-col gap-gutter-md">
+          <h2 id="theme-cards-heading" class="sr-only">Detailed Theme Breakdowns</h2>
+
+          <!-- Theme 1 (Expanded by default) -->
+          <article id="payment-failures" class="bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden">
+            <button type="button" data-theme-toggle="theme-1-body" aria-expanded="true" class="w-full p-gutter-lg flex items-center justify-between gap-gutter-lg text-left hover:bg-surface-container transition-colors duration-state-change cursor-pointer">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span class="inline-flex items-center justify-center min-w-[32px] h-8 px-gutter-sm rounded bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums">#1</span>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-gutter-sm">
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Payment Failures</h3>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-negative-container text-on-negative-container border border-negative/30 font-label text-label-sm">78% Negative</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-gutter-xs">UPI timeouts, card debit without confirmation, and delayed auto-reversals during peak hours.</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-xl shrink-0">
+                <div class="text-right">
+                  <p class="font-mono text-mono-sm text-on-surface tabular-nums">2,140 reviews (19.7%)</p>
+                  <p class="font-mono text-mono-sm text-negative tabular-nums">+14% WoW</p>
+                </div>
+                <span class="material-symbols-outlined text-[20px] text-on-surface-variant theme-chevron transition-transform duration-state-change" aria-hidden="true">expand_less</span>
+              </div>
+            </button>
+
+            <div id="theme-1-body" class="p-gutter-lg pt-0 border-t border-outline-variant flex flex-col gap-gutter-lg">
+              <div class="grid grid-cols-12 gap-gutter-lg pt-gutter-lg">
+                <!-- Sentiment & Weekly Sparkline -->
+                <div class="col-span-4 bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md">
+                  <div>
+                    <h4 class="font-label text-label-md text-on-surface-variant mb-gutter-sm">Sentiment Breakdown</h4>
+                    <div class="w-full h-2.5 rounded-full overflow-hidden flex bg-surface-container-highest mb-gutter-sm">
+                      <div class="bg-negative h-full" style="width: 78%;"></div>
+                      <div class="bg-neutral-sentiment h-full" style="width: 12%;"></div>
+                      <div class="bg-positive h-full" style="width: 10%;"></div>
+                    </div>
+                    <div class="flex items-center justify-between font-mono text-mono-sm tabular-nums">
+                      <span class="text-negative">78% Neg</span>
+                      <span class="text-neutral-sentiment">12% Neu</span>
+                      <span class="text-positive">10% Pos</span>
+                    </div>
+                  </div>
+                  <div>
+                    <h4 class="font-label text-label-md text-on-surface-variant mb-gutter-xs">12-Week Volume Trend (W1 → W12)</h4>
+                    <svg viewBox="0 0 260 64" class="w-full h-16" role="img" aria-label="Payment Failures 12-week trend">
+                      <polyline fill="none" stroke="#FB7185" stroke-width="2" points="10,48 32,45 54,44 76,38 98,18 120,26 142,32 164,30 186,26 208,22 230,18 250,12"></polyline>
+                      <circle cx="250" cy="12" r="3" fill="#FB7185"></circle>
+                    </svg>
+                    <p class="font-body text-body-sm text-outline">Peaked in W5 (235 reviews) and climbing again in W11–W12.</p>
+                  </div>
+                </div>
+
+                <!-- Verbatim Quotes -->
+                <div class="col-span-8 grid grid-cols-2 gap-gutter-md">
+                  <blockquote class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                      <span class="font-mono text-mono-sm text-negative tabular-nums">1.0 ★ · Negative Example</span>
+                      <time class="font-mono text-mono-sm text-outline tabular-nums">Nov 27, 2026</time>
+                    </div>
+                    <p class="font-body text-body-md text-on-surface text-pretty">
+                      &#34;Three times this week my rent transfer timed out at the UPI confirmation screen while the amount was still debited. Had to wait 48 hours for auto-reversal.&#34;
+                    </p>
+                    <span class="font-label text-label-sm text-outline">W12 · Processed Review</span>
+                  </blockquote>
+
+                  <blockquote class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                      <span class="font-mono text-mono-sm text-positive tabular-nums">4.0 ★ · Positive Example</span>
+                      <time class="font-mono text-mono-sm text-outline tabular-nums">Nov 14, 2026</time>
+                    </div>
+                    <p class="font-body text-body-md text-on-surface text-pretty">
+                      &#34;Card payment failed once during bank maintenance, but the new pending status banner explained why instead of leaving me guessing.&#34;
+                    </p>
+                    <span class="font-label text-label-sm text-outline">W10 · Processed Review</span>
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Theme 2 -->
+          <article id="login-issues" class="bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden">
+            <button type="button" data-theme-toggle="theme-2-body" aria-expanded="false" class="w-full p-gutter-lg flex items-center justify-between gap-gutter-lg text-left hover:bg-surface-container transition-colors duration-state-change cursor-pointer">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span class="inline-flex items-center justify-center min-w-[32px] h-8 px-gutter-sm rounded bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums">#2</span>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-gutter-sm">
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Login Issues</h3>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-negative-container text-on-negative-container border border-negative/30 font-label text-label-sm">71% Negative</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-gutter-xs">SMS OTP delivery latency and biometric token invalidation after app restarts.</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-xl shrink-0">
+                <div class="text-right">
+                  <p class="font-mono text-mono-sm text-on-surface tabular-nums">1,680 reviews (15.5%)</p>
+                  <p class="font-mono text-mono-sm text-positive tabular-nums">-8% WoW</p>
+                </div>
+                <span class="material-symbols-outlined text-[20px] text-on-surface-variant theme-chevron transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </div>
+            </button>
+            <div id="theme-2-body" class="hidden p-gutter-lg pt-0 border-t border-outline-variant">
+              <div class="grid grid-cols-12 gap-gutter-lg pt-gutter-lg">
+                <div class="col-span-4 bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md">
+                  <div>
+                    <h4 class="font-label text-label-md text-on-surface-variant mb-gutter-sm">Sentiment Breakdown</h4>
+                    <div class="w-full h-2.5 rounded-full overflow-hidden flex bg-surface-container-highest mb-gutter-sm">
+                      <div class="bg-negative h-full" style="width: 71%;"></div>
+                      <div class="bg-neutral-sentiment h-full" style="width: 16%;"></div>
+                      <div class="bg-positive h-full" style="width: 13%;"></div>
+                    </div>
+                    <div class="flex items-center justify-between font-mono text-mono-sm tabular-nums">
+                      <span class="text-negative">71% Neg</span>
+                      <span class="text-neutral-sentiment">16% Neu</span>
+                      <span class="text-positive">13% Pos</span>
+                    </div>
+                  </div>
+                  <p class="font-body text-body-sm text-outline">Trending downward since W8 biometric hotfix.</p>
+                </div>
+                <div class="col-span-8 grid grid-cols-2 gap-gutter-md">
+                  <blockquote class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                      <span class="font-mono text-mono-sm text-negative tabular-nums">1.0 ★ · Negative Example</span>
+                      <time class="font-mono text-mono-sm text-outline tabular-nums">Nov 22, 2026</time>
+                    </div>
+                    <p class="font-body text-body-md text-on-surface text-pretty">&#34;Fingerprint unlock keeps failing after every app restart and the SMS OTP takes 5 minutes to arrive, by which time the session has already expired.&#34;</p>
+                  </blockquote>
+                  <blockquote class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                      <span class="font-mono text-mono-sm text-positive tabular-nums">4.0 ★ · Positive Example</span>
+                      <time class="font-mono text-mono-sm text-outline tabular-nums">Nov 29, 2026</time>
+                    </div>
+                    <p class="font-body text-body-md text-on-surface text-pretty">&#34;Passkey login works smoothly on Android 15 now—haven&#39;t needed an SMS code in two weeks.&#34;</p>
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Theme 3 -->
+          <article id="app-performance" class="bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden">
+            <button type="button" data-theme-toggle="theme-3-body" aria-expanded="false" class="w-full p-gutter-lg flex items-center justify-between gap-gutter-lg text-left hover:bg-surface-container transition-colors duration-state-change cursor-pointer">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span class="inline-flex items-center justify-center min-w-[32px] h-8 px-gutter-sm rounded bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums">#3</span>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-gutter-sm">
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">App Performance</h3>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-neutral-sentiment-container text-on-neutral-sentiment-container border border-neutral-sentiment/30 font-label text-label-sm">Mixed Sentiment</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-gutter-xs">Cold-start latency and scroll stutter on large transaction ledgers for mid-range devices.</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-xl shrink-0">
+                <div class="text-right">
+                  <p class="font-mono text-mono-sm text-on-surface tabular-nums">1,490 reviews (13.7%)</p>
+                  <p class="font-mono text-mono-sm text-outline tabular-nums">-3% WoW</p>
+                </div>
+                <span class="material-symbols-outlined text-[20px] text-on-surface-variant theme-chevron transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </div>
+            </button>
+            <div id="theme-3-body" class="hidden p-gutter-lg pt-0 border-t border-outline-variant">
+              <div class="grid grid-cols-12 gap-gutter-lg pt-gutter-lg">
+                <div class="col-span-4 bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md">
+                  <div>
+                    <h4 class="font-label text-label-md text-on-surface-variant mb-gutter-sm">Sentiment Breakdown</h4>
+                    <div class="w-full h-2.5 rounded-full overflow-hidden flex bg-surface-container-highest mb-gutter-sm">
+                      <div class="bg-negative h-full" style="width: 42%;"></div>
+                      <div class="bg-neutral-sentiment h-full" style="width: 31%;"></div>
+                      <div class="bg-positive h-full" style="width: 27%;"></div>
+                    </div>
+                    <div class="flex items-center justify-between font-mono text-mono-sm tabular-nums">
+                      <span class="text-negative">42% Neg</span>
+                      <span class="text-neutral-sentiment">31% Neu</span>
+                      <span class="text-positive">27% Pos</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-span-8 grid grid-cols-2 gap-gutter-md">
+                  <blockquote class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                      <span class="font-mono text-mono-sm text-negative tabular-nums">2.0 ★ · Negative Example</span>
+                      <time class="font-mono text-mono-sm text-outline tabular-nums">Nov 11, 2026</time>
+                    </div>
+                    <p class="font-body text-body-md text-on-surface text-pretty">&#34;Scrolling back more than three months in the ledger freezes the screen for 4–5 seconds on my Galaxy A54.&#34;</p>
+                  </blockquote>
+                  <blockquote class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                      <span class="font-mono text-mono-sm text-positive tabular-nums">5.0 ★ · Positive Example</span>
+                      <time class="font-mono text-mono-sm text-outline tabular-nums">Nov 19, 2026</time>
+                    </div>
+                    <p class="font-body text-body-md text-on-surface text-pretty">&#34;Since the October update the app opens right away on my Pixel 8 and syncing two bank accounts takes under three seconds.&#34;</p>
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Theme 4 -->
+          <article id="customer-support" class="bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden">
+            <button type="button" data-theme-toggle="theme-4-body" aria-expanded="false" class="w-full p-gutter-lg flex items-center justify-between gap-gutter-lg text-left hover:bg-surface-container transition-colors duration-state-change cursor-pointer">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span class="inline-flex items-center justify-center min-w-[32px] h-8 px-gutter-sm rounded bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums">#4</span>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-gutter-sm">
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Customer Support</h3>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-negative-container text-on-negative-container border border-negative/30 font-label text-label-sm">64% Negative</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-gutter-xs">Slow escalation from in-app chatbot to human agents for disputed transfers.</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-xl shrink-0">
+                <div class="text-right">
+                  <p class="font-mono text-mono-sm text-on-surface tabular-nums">1,120 reviews (10.3%)</p>
+                  <p class="font-mono text-mono-sm text-negative tabular-nums">+6% WoW</p>
+                </div>
+                <span class="material-symbols-outlined text-[20px] text-on-surface-variant theme-chevron transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </div>
+            </button>
+            <div id="theme-4-body" class="hidden p-gutter-lg pt-0 border-t border-outline-variant">
+              <div class="grid grid-cols-12 gap-gutter-lg pt-gutter-lg">
+                <div class="col-span-4 bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md">
+                  <div>
+                    <h4 class="font-label text-label-md text-on-surface-variant mb-gutter-sm">Sentiment Breakdown</h4>
+                    <div class="w-full h-2.5 rounded-full overflow-hidden flex bg-surface-container-highest mb-gutter-sm">
+                      <div class="bg-negative h-full" style="width: 64%;"></div>
+                      <div class="bg-neutral-sentiment h-full" style="width: 18%;"></div>
+                      <div class="bg-positive h-full" style="width: 18%;"></div>
+                    </div>
+                    <div class="flex items-center justify-between font-mono text-mono-sm tabular-nums">
+                      <span class="text-negative">64% Neg</span>
+                      <span class="text-neutral-sentiment">18% Neu</span>
+                      <span class="text-positive">18% Pos</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-span-8 grid grid-cols-2 gap-gutter-md">
+                  <blockquote class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                      <span class="font-mono text-mono-sm text-negative tabular-nums">1.0 ★ · Negative Example</span>
+                      <time class="font-mono text-mono-sm text-outline tabular-nums">Nov 25, 2026</time>
+                    </div>
+                    <p class="font-body text-body-md text-on-surface text-pretty">&#34;Stuck in an automated chat loop for 20 minutes before getting a ticket number, and still waiting three days for a reply.&#34;</p>
+                  </blockquote>
+                  <blockquote class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                      <span class="font-mono text-mono-sm text-positive tabular-nums">5.0 ★ · Positive Example</span>
+                      <time class="font-mono text-mono-sm text-outline tabular-nums">Nov 18, 2026</time>
+                    </div>
+                    <p class="font-body text-body-md text-on-surface text-pretty">&#34;Once I reached the billing specialist via phone callback, they resolved my duplicate charge in ten minutes.&#34;</p>
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Theme 5 -->
+          <article id="feature-requests" class="bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden">
+            <button type="button" data-theme-toggle="theme-5-body" aria-expanded="false" class="w-full p-gutter-lg flex items-center justify-between gap-gutter-lg text-left hover:bg-surface-container transition-colors duration-state-change cursor-pointer">
+              <div class="flex items-center gap-gutter-md min-w-0">
+                <span class="inline-flex items-center justify-center min-w-[32px] h-8 px-gutter-sm rounded bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-on-surface tabular-nums">#5</span>
+                <div class="min-w-0">
+                  <div class="flex items-center gap-gutter-sm">
+                    <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Feature Requests</h3>
+                    <span class="px-gutter-sm py-gutter-xs rounded-full bg-positive-container text-on-positive-container border border-positive/30 font-label text-label-sm">58% Positive</span>
+                  </div>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant mt-gutter-xs">Requests for recurring bill splitting, shared household budgets, and scheduled CSV exports.</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-gutter-xl shrink-0">
+                <div class="text-right">
+                  <p class="font-mono text-mono-sm text-on-surface tabular-nums">945 reviews (8.7%)</p>
+                  <p class="font-mono text-mono-sm text-positive tabular-nums">+11% WoW</p>
+                </div>
+                <span class="material-symbols-outlined text-[20px] text-on-surface-variant theme-chevron transition-transform duration-state-change" aria-hidden="true">expand_more</span>
+              </div>
+            </button>
+            <div id="theme-5-body" class="hidden p-gutter-lg pt-0 border-t border-outline-variant">
+              <div class="grid grid-cols-12 gap-gutter-lg pt-gutter-lg">
+                <div class="col-span-4 bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-md">
+                  <div>
+                    <h4 class="font-label text-label-md text-on-surface-variant mb-gutter-sm">Sentiment Breakdown</h4>
+                    <div class="w-full h-2.5 rounded-full overflow-hidden flex bg-surface-container-highest mb-gutter-sm">
+                      <div class="bg-negative h-full" style="width: 14%;"></div>
+                      <div class="bg-neutral-sentiment h-full" style="width: 28%;"></div>
+                      <div class="bg-positive h-full" style="width: 58%;"></div>
+                    </div>
+                    <div class="flex items-center justify-between font-mono text-mono-sm tabular-nums">
+                      <span class="text-negative">14% Neg</span>
+                      <span class="text-neutral-sentiment">28% Neu</span>
+                      <span class="text-positive">58% Pos</span>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-span-8 grid grid-cols-2 gap-gutter-md">
+                  <blockquote class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                      <span class="font-mono text-mono-sm text-positive tabular-nums">5.0 ★ · Positive Example</span>
+                      <time class="font-mono text-mono-sm text-outline tabular-nums">Nov 28, 2026</time>
+                    </div>
+                    <p class="font-body text-body-md text-on-surface text-pretty">&#34;Cleanest budgeting breakdown I have used on Android. The instant category tagging saves me twenty minutes every Sunday night, and I would love a recurring bill split option next.&#34;</p>
+                  </blockquote>
+                  <blockquote class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col justify-between gap-gutter-sm">
+                    <div class="flex items-center justify-between">
+                      <span class="font-mono text-mono-sm text-neutral-sentiment tabular-nums">3.0 ★ · Neutral Example</span>
+                      <time class="font-mono text-mono-sm text-outline tabular-nums">Nov 20, 2026</time>
+                    </div>
+                    <p class="font-body text-body-md text-on-surface text-pretty">&#34;Great daily tracker, though I still have to export transactions manually each month instead of scheduling a CSV to my email.&#34;</p>
+                  </blockquote>
+                </div>
+              </div>
+            </div>
+          </article>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('[data-theme-toggle]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          const targetId = btn.getAttribute('data-theme-toggle');
+          const panel = document.getElementById(targetId);
+          const icon = btn.querySelector('.theme-chevron');
+          if (!panel) return;
+          const isExpanded = btn.getAttribute('aria-expanded') === 'true';
+          btn.setAttribute('aria-expanded', String(!isExpanded));
+          panel.classList.toggle('hidden', isExpanded);
+          if (icon) icon.textContent = isExpanded ? 'expand_more' : 'expand_less';
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

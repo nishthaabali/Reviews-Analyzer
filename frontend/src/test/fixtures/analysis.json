@@ -1,0 +1,86 @@
+{
+  "data": {
+    "run_week": "2026-W48",
+    "status": "done",
+    "finalized_at": "2026-12-02T11:01:45.893745Z",
+    "product": {
+      "name": "Groww",
+      "package": "com.nextbillion.groww",
+      "country": "in"
+    },
+    "window": {
+      "start": "2026-09-14",
+      "end": "2026-11-22",
+      "weeks": 10
+    },
+    "weeks": [
+      {
+        "week_id": "2026-W38",
+        "start_date": "2026-09-14",
+        "end_date": "2026-09-20"
+      },
+      {
+        "week_id": "2026-W39",
+        "start_date": "2026-09-21",
+        "end_date": "2026-09-27"
+      },
+      {
+        "week_id": "2026-W40",
+        "start_date": "2026-09-28",
+        "end_date": "2026-10-04"
+      },
+      {
+        "week_id": "2026-W41",
+        "start_date": "2026-10-05",
+        "end_date": "2026-10-11"
+      },
+      {
+        "week_id": "2026-W42",
+        "start_date": "2026-10-12",
+        "end_date": "2026-10-18"
+      },
+      {
+        "week_id": "2026-W43",
+        "start_date": "2026-10-19",
+        "end_date": "2026-10-25"
+      },
+      {
+        "week_id": "2026-W44",
+        "start_date": "2026-10-26",
+        "end_date": "2026-11-01"
+      },
+      {
+        "week_id": "2026-W45",
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-08"
+      },
+      {
+        "week_id": "2026-W46",
+        "start_date": "2026-11-09",
+        "end_date": "2026-11-15"
+      },
+      {
+        "week_id": "2026-W47",
+        "start_date": "2026-11-16",
+        "end_date": "2026-11-22"
+      }
+    ],
+    "key_metrics": {
+      "collected": 9283,
+      "processed": 1147,
+      "excluded": 8136,
+      "rated_count": 1147,
+      "avg_rating": 2.9,
+      "collected_avg_rating": 4.42,
+      "other_share": 0.5004,
+      "availability": {}
+    }
+  },
+  "meta": {
+    "request_id": "ceb86e39fe3b44e0afd89737384da72e",
+    "generated_at": "2026-12-02T20:39:06.488157Z",
+    "timezone": "Asia/Kolkata",
+    "api_version": "v1",
+    "run_week": "2026-W48"
+  }
+}

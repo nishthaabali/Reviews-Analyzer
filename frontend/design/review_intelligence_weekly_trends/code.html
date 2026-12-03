@@ -1,0 +1,377 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Intelligence — Weekly Trends</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#ADC6FF',
+        'on-primary': '#002E6A',
+        'primary-container': '#4D8EFF',
+        'on-primary-container': '#001C46',
+        'secondary': '#B1C6F9',
+        'on-secondary': '#182F59',
+        'secondary-container': '#304671',
+        'on-secondary-container': '#9FB5E7',
+        'tertiary': '#FFB786',
+        'on-tertiary': '#502400',
+        'tertiary-container': '#DF7412',
+        'on-tertiary-container': '#351600',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'positive': '#34D399',
+        'on-positive': '#022C22',
+        'positive-container': '#064E3B',
+        'on-positive-container': '#A7F3D0',
+        'neutral-sentiment': '#FBBF24',
+        'on-neutral-sentiment': '#451A03',
+        'neutral-sentiment-container': '#78350F',
+        'on-neutral-sentiment-container': '#FDE68A',
+        'negative': '#FB7185',
+        'on-negative': '#4C0519',
+        'negative-container': '#881337',
+        'on-negative-container': '#FECDD3',
+        'background': '#10131A',
+        'on-background': '#E1E2EC',
+        'surface': '#10131A',
+        'surface-dim': '#10131A',
+        'surface-bright': '#363941',
+        'surface-container-lowest': '#0B0E15',
+        'surface-container-low': '#191B23',
+        'surface-container': '#1D2027',
+        'surface-container-high': '#272A31',
+        'surface-container-highest': '#32353C',
+        'on-surface': '#E1E2EC',
+        'surface-variant': '#424754',
+        'on-surface-variant': '#C2C6D6',
+        'outline': '#8C909F',
+        'outline-variant': '#424754',
+        'inverse-surface': '#E1E2EC',
+        'inverse-on-surface': '#2E3038',
+        'inverse-primary': '#005AC2',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-sm': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Left Sidebar Navigation -->
+    <aside class="w-60 shrink-0 min-h-[1024px] bg-surface-container-lowest border-r border-outline-variant flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+        <a href="../overview/Overview.html" class="flex items-center gap-gutter-md px-gutter-sm py-gutter-xs rounded hover:bg-surface-container-low transition-colors duration-state-change">
+          <div class="w-8 h-8 rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12h4l3-7 4 14 3-7h4"></path>
+            </svg>
+          </div>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface leading-tight">Review Intelligence</span>
+        </a>
+
+        <nav aria-label="Primary" class="flex flex-col gap-gutter-xs">
+          <a href="../overview/Overview.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface border border-transparent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Overview</span>
+          </a>
+          <a href="../themes-insights/ThemesInsights.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface border border-transparent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">category</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Themes &amp; Insights</span>
+          </a>
+          <a href="../review-analytics/ReviewAnalytics.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface border border-transparent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Review Analytics</span>
+          </a>
+          <a href="../weekly-trends/WeeklyTrends.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-surface-container-high text-primary border border-outline-variant">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">timeline</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Weekly Trends</span>
+          </a>
+          <a href="../reports-exports/ReportsExports.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface border border-transparent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Reports &amp; Exports</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-lg border-t border-outline-variant">
+        <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Illustrative Dataset</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-outline">Sample metrics &amp; quotes for FinFlow (Play Store).</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 flex flex-col min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <header class="h-16 bg-surface-container-lowest border-b border-outline-variant px-gutter-xl flex items-center justify-between gap-gutter-lg shrink-0">
+        <div class="flex items-center gap-gutter-lg min-w-0">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded bg-secondary-container text-on-secondary-container border border-outline-variant flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_balance_wallet</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-tight">FinFlow</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline">Google Play Store · com.finflow.app</span>
+            </div>
+          </div>
+          <div class="h-5 w-px bg-outline-variant" aria-hidden="true"></div>
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded bg-surface-container border border-outline-variant">
+            <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">date_range</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">12-Week Window:</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">Sep 9 – Dec 1, 2026</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-lg shrink-0">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline tabular-nums">Updated Dec 2, 2026 · 00:10</span>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">refresh</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Run Analysis</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl max-w-[1440px] w-full">
+        <div class="flex items-end justify-between gap-gutter-lg">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Weekly Trends</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-gutter-xs">
+              Week-by-week evolution across consistent Monday–Sunday boundaries to spot emerging regressions and recoveries.
+            </p>
+          </div>
+        </div>
+
+        <!-- Trend Chart + Selected Week Inspector -->
+        <div class="grid grid-cols-12 gap-gutter-xl items-stretch">
+          <section class="col-span-8 bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-center justify-between gap-gutter-md">
+              <div>
+                <h2 class="font-headline text-headline-md text-on-surface">Processed Rating &amp; Sentiment Trajectory</h2>
+                <p class="font-body text-body-sm text-on-surface-variant">Average processed star rating (W1–W12) with notable release markers</p>
+              </div>
+              <span class="font-mono text-mono-sm text-positive tabular-nums">W5 dip (3.5★) → W12 recovery (4.0★)</span>
+            </header>
+
+            <div class="bg-surface-container border border-outline-variant rounded p-gutter-md">
+              <svg viewBox="0 0 660 200" class="w-full h-auto" role="img" aria-label="12-week processed rating trajectory">
+                <line x1="40" y1="30" x2="630" y2="30" stroke="#424754" stroke-dasharray="3 3"></line>
+                <line x1="40" y1="80" x2="630" y2="80" stroke="#424754" stroke-dasharray="3 3"></line>
+                <line x1="40" y1="130" x2="630" y2="130" stroke="#424754" stroke-dasharray="3 3"></line>
+                <line x1="40" y1="170" x2="630" y2="170" stroke="#424754"></line>
+                <text x="32" y="34" fill="#8C909F" font-family="Spline Sans Mono" font-size="10" text-anchor="end">4.5★</text>
+                <text x="32" y="84" fill="#8C909F" font-family="Spline Sans Mono" font-size="10" text-anchor="end">4.0★</text>
+                <text x="32" y="134" fill="#8C909F" font-family="Spline Sans Mono" font-size="10" text-anchor="end">3.5★</text>
+                <polyline fill="none" stroke="#ADC6FF" stroke-width="2.5" points="65,90 114,90 163,100 212,110 261,130 310,120 359,100 408,90 457,100 506,90 555,90 604,80"></polyline>
+                <circle cx="261" cy="130" r="5" fill="#FB7185" stroke="#1D2027" stroke-width="2"></circle>
+                <circle cx="604" cy="80" r="5" fill="#34D399" stroke="#1D2027" stroke-width="2"></circle>
+                <text x="65" y="188" fill="#8C909F" font-family="Spline Sans Mono" font-size="10" text-anchor="middle">W1</text>
+                <text x="163" y="188" fill="#8C909F" font-family="Spline Sans Mono" font-size="10" text-anchor="middle">W3</text>
+                <text x="261" y="188" fill="#FB7185" font-family="Spline Sans Mono" font-size="10" text-anchor="middle">W5</text>
+                <text x="359" y="188" fill="#8C909F" font-family="Spline Sans Mono" font-size="10" text-anchor="middle">W7</text>
+                <text x="457" y="188" fill="#8C909F" font-family="Spline Sans Mono" font-size="10" text-anchor="middle">W9</text>
+                <text x="604" y="188" fill="#34D399" font-family="Spline Sans Mono" font-size="10" text-anchor="middle">W12</text>
+              </svg>
+            </div>
+          </section>
+
+          <!-- Selected Week Detail Panel -->
+          <aside id="week-inspector" class="col-span-4 bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <div>
+              <div class="flex items-center justify-between gap-gutter-sm">
+                <span id="wi-badge" class="px-gutter-sm py-gutter-xs rounded bg-surface-container-high border border-outline-variant font-mono text-mono-sm text-primary">W12 Selected</span>
+                <span id="wi-rating" class="font-mono text-mono-sm text-positive tabular-nums">4.0 / 5.0 ★</span>
+              </div>
+              <h2 id="wi-dates" class="font-headline text-headline-md text-on-surface mt-gutter-sm">Nov 25 – Dec 1, 2026</h2>
+              <p id="wi-note" class="font-body text-body-md text-on-surface-variant mt-gutter-xs">
+                Highest weekly processed rating in the 12-week window, though Payment Failures rose +14% WoW after v4.8 rollout.
+              </p>
+            </div>
+
+            <div class="bg-surface-container border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-sm">
+              <div class="flex justify-between font-mono text-mono-sm tabular-nums">
+                <span class="text-on-surface-variant">Collected / Processed</span>
+                <span id="wi-counts" class="text-on-surface">1,120 / 980</span>
+              </div>
+              <div class="flex justify-between font-mono text-mono-sm tabular-nums">
+                <span class="text-on-surface-variant">Top Theme</span>
+                <span id="wi-theme" class="text-negative">Payment Failures</span>
+              </div>
+              <div class="flex justify-between font-mono text-mono-sm tabular-nums">
+                <span class="text-on-surface-variant">Sentiment (Pos/Neu/Neg)</span>
+                <span id="wi-sent" class="text-on-surface">71% / 10% / 19%</span>
+              </div>
+            </div>
+
+            <p class="font-body text-body-sm text-outline">Select any row in the weekly table below to inspect that week.</p>
+          </aside>
+        </div>
+
+        <!-- 12-Week Detailed Table -->
+        <section class="bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden">
+          <header class="p-gutter-lg border-b border-outline-variant flex items-center justify-between">
+            <h2 class="font-headline text-headline-md text-on-surface">12-Week Breakdown (W12 → W1)</h2>
+            <span class="font-mono text-mono-sm text-outline tabular-nums">Total: 12,500 collected · 10,850 processed</span>
+          </header>
+
+          <div class="w-full overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-container-high border-b border-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant">Week &amp; Date Range</th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant text-right">Collected</th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant text-right">Processed</th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant text-right">Avg Rating</th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant">Sentiment (Pos/Neu/Neg)</th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant">Top Theme</th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant">Notable Pattern</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-outline-variant">
+                <tr data-week-row data-week="W12" data-dates="Nov 25 – Dec 1, 2026" data-counts="1,120 / 980" data-rating="4.0 / 5.0 ★" data-theme="Payment Failures" data-sent="71% / 10% / 19%" data-note="Highest weekly processed rating in the 12-week window, though Payment Failures rose +14% WoW after v4.8 rollout." class="bg-surface-container cursor-pointer hover:bg-surface-container-high transition-colors">
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-sm text-primary tabular-nums">W12 · Nov 25 – Dec 1</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-on-surface-variant tabular-nums">1,120</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-on-surface tabular-nums">980</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-positive tabular-nums">4.0 ★</td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-sm text-on-surface-variant tabular-nums">71% / 10% / 19%</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">Payment Failures</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-on-surface-variant">UPI timeout reports +14% WoW</td>
+                </tr>
+                <tr data-week-row data-week="W11" data-dates="Nov 18 – Nov 24, 2026" data-counts="1,040 / 900" data-rating="3.9 / 5.0 ★" data-theme="Payment Failures" data-sent="69% / 11% / 20%" data-note="Login Issues dropped 8% following passkey rollout; Payment Failures remained top driver of 1-star reviews." class="cursor-pointer hover:bg-surface-container transition-colors">
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-sm text-on-surface tabular-nums">W11 · Nov 18 – Nov 24</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-on-surface-variant tabular-nums">1,040</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-on-surface tabular-nums">900</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-positive tabular-nums">3.9 ★</td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-sm text-on-surface-variant tabular-nums">69% / 11% / 20%</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">Payment Failures</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-on-surface-variant">Login Issues -8% after passkey fix</td>
+                </tr>
+                <tr data-week-row data-week="W10" data-dates="Nov 11 – Nov 17, 2026" data-counts="1,080 / 945" data-rating="3.9 / 5.0 ★" data-theme="Feature Requests" data-sent="68% / 12% / 20%" data-note="Feature Requests surged +11% as power users praised budgeting speed and asked for bill splitting." class="cursor-pointer hover:bg-surface-container transition-colors">
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-sm text-on-surface tabular-nums">W10 · Nov 11 – Nov 17</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-on-surface-variant tabular-nums">1,080</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-on-surface tabular-nums">945</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-positive tabular-nums">3.9 ★</td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-sm text-on-surface-variant tabular-nums">68% / 12% / 20%</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">Feature Requests</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-on-surface-variant">Bill-split &amp; CSV export requests</td>
+                </tr>
+                <tr data-week-row data-week="W8" data-dates="Oct 28 – Nov 3, 2026" data-counts="1,010 / 880" data-rating="3.9 / 5.0 ★" data-theme="App Performance" data-sent="68% / 11% / 21%" data-note="October performance patch reduced cold-start complaints across Pixel and Samsung devices." class="cursor-pointer hover:bg-surface-container transition-colors">
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-sm text-on-surface tabular-nums">W8 · Oct 28 – Nov 3</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-on-surface-variant tabular-nums">1,010</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-on-surface tabular-nums">880</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-positive tabular-nums">3.9 ★</td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-sm text-on-surface-variant tabular-nums">68% / 11% / 21%</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">App Performance</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-on-surface-variant">Cold-start latency improved</td>
+                </tr>
+                <tr data-week-row data-week="W5" data-dates="Oct 7 – Oct 13, 2026" data-counts="1,120 / 970" data-rating="3.5 / 5.0 ★" data-theme="Payment Failures" data-sent="55% / 13% / 32%" data-note="Sharpest rating dip (3.5★) caused by gateway outage on Oct 9–10 affecting UPI transfers." class="cursor-pointer hover:bg-surface-container transition-colors">
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-sm text-negative tabular-nums">W5 · Oct 7 – Oct 13</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-on-surface-variant tabular-nums">1,120</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-on-surface tabular-nums">970</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-negative tabular-nums">3.5 ★</td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-sm text-on-surface-variant tabular-nums">55% / 13% / 32%</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">Payment Failures</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-negative">Gateway outage spike (-0.3★)</td>
+                </tr>
+                <tr data-week-row data-week="W1" data-dates="Sep 9 – Sep 15, 2026" data-counts="980 / 850" data-rating="3.9 / 5.0 ★" data-theme="Login Issues" data-sent="67% / 12% / 21%" data-note="Baseline week at start of 12-week rolling window." class="cursor-pointer hover:bg-surface-container transition-colors">
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-sm text-on-surface tabular-nums">W1 · Sep 9 – Sep 15</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-on-surface-variant tabular-nums">980</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-on-surface tabular-nums">850</td>
+                  <td class="px-gutter-lg py-gutter-md text-right font-mono text-mono-sm text-positive tabular-nums">3.9 ★</td>
+                  <td class="px-gutter-lg py-gutter-md font-mono text-mono-sm text-on-surface-variant tabular-nums">67% / 12% / 21%</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">Login Issues</td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-sm text-on-surface-variant">Window baseline</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const rows = document.querySelectorAll('[data-week-row]');
+      rows.forEach(function (row) {
+        row.addEventListener('click', function () {
+          rows.forEach(function (r) { r.classList.remove('bg-surface-container'); });
+          row.classList.add('bg-surface-container');
+          document.getElementById('wi-badge').textContent = row.getAttribute('data-week') + ' Selected';
+          document.getElementById('wi-dates').textContent = row.getAttribute('data-dates');
+          document.getElementById('wi-counts').textContent = row.getAttribute('data-counts');
+          document.getElementById('wi-rating').textContent = row.getAttribute('data-rating');
+          document.getElementById('wi-theme').textContent = row.getAttribute('data-theme');
+          document.getElementById('wi-sent').textContent = row.getAttribute('data-sent');
+          document.getElementById('wi-note').textContent = row.getAttribute('data-note');
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

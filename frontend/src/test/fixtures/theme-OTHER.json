@@ -1,0 +1,188 @@
+{
+  "data": {
+    "theme": {
+      "theme_id": "OTHER",
+      "name": "Other",
+      "is_other": true,
+      "summary": "Specific issues no theme covers (OTHER) and general praise or anger with no topic (GENERIC).",
+      "includes": [],
+      "excludes": [],
+      "keywords": [],
+      "count": 574,
+      "share": 0.5004,
+      "avg_rating": 3.81,
+      "neg_share": 0.2857,
+      "note_rank": null,
+      "availability": {}
+    },
+    "sentiment": {
+      "positive": 334,
+      "neutral": 76,
+      "negative": 164
+    },
+    "rating_distribution": {
+      "1": 131,
+      "2": 17,
+      "3": 27,
+      "4": 56,
+      "5": 343
+    },
+    "weekly": [
+      {
+        "week_id": "2026-W38",
+        "count": 63,
+        "share": 0.4406
+      },
+      {
+        "week_id": "2026-W39",
+        "count": 61,
+        "share": 0.4266
+      },
+      {
+        "week_id": "2026-W40",
+        "count": 43,
+        "share": 0.5309
+      },
+      {
+        "week_id": "2026-W41",
+        "count": 67,
+        "share": 0.5038
+      },
+      {
+        "week_id": "2026-W42",
+        "count": 54,
+        "share": 0.5192
+      },
+      {
+        "week_id": "2026-W43",
+        "count": 41,
+        "share": 0.4059
+      },
+      {
+        "week_id": "2026-W44",
+        "count": 75,
+        "share": 0.5906
+      },
+      {
+        "week_id": "2026-W45",
+        "count": 47,
+        "share": 0.5054
+      },
+      {
+        "week_id": "2026-W46",
+        "count": 67,
+        "share": 0.536
+      },
+      {
+        "week_id": "2026-W47",
+        "count": 56,
+        "share": 0.5773
+      }
+    ],
+    "other_breakdown": {
+      "OTHER": 221,
+      "GENERIC": 353
+    },
+    "positive_examples": [
+      {
+        "review_id": "164d67355a7a11cdf1c3e37fa2ab62b6b8b2e5b465555a437da5816aefd7a034",
+        "source": "play_store",
+        "rating": 5,
+        "title": null,
+        "text": "Review 164d6735: 5★ positive.",
+        "date": "2026-11-16T13:12:37Z",
+        "week_id": "2026-W47",
+        "app_version": "18.25.0",
+        "thumbs_up": 275,
+        "theme_id": "GENERIC",
+        "theme_name": "Other",
+        "sentiment": "positive",
+        "pii_redacted": false
+      },
+      {
+        "review_id": "eb12230c8bd40ad8b5236822b50efd36d6f7e74256facdb709f7aa3a944bfe9b",
+        "source": "play_store",
+        "rating": 5,
+        "title": null,
+        "text": "Review eb12230c: 5★ positive.",
+        "date": "2026-10-03T07:56:46Z",
+        "week_id": "2026-W40",
+        "app_version": "18.19.2",
+        "thumbs_up": 195,
+        "theme_id": "OTHER",
+        "theme_name": "Other",
+        "sentiment": "positive",
+        "pii_redacted": false
+      },
+      {
+        "review_id": "701ee3dd9a90e68379e4afa9dddda8d3d64fe81f16f39dd5a6857d69620127ec",
+        "source": "play_store",
+        "rating": 5,
+        "title": null,
+        "text": "Review 701ee3dd: 5★ positive.",
+        "date": "2026-11-02T04:12:11Z",
+        "week_id": "2026-W45",
+        "app_version": "18.22.1",
+        "thumbs_up": 152,
+        "theme_id": "OTHER",
+        "theme_name": "Other",
+        "sentiment": "positive",
+        "pii_redacted": false
+      }
+    ],
+    "negative_examples": [
+      {
+        "review_id": "729c6312972e58d57d36ba65bf3b75726764c5c5ac92c03c80e57d6644591e56",
+        "source": "play_store",
+        "rating": 4,
+        "title": null,
+        "text": "Review 729c6312: 4★ negative.",
+        "date": "2026-11-20T13:33:37Z",
+        "week_id": "2026-W47",
+        "app_version": "18.25.0",
+        "thumbs_up": 365,
+        "theme_id": "OTHER",
+        "theme_name": "Other",
+        "sentiment": "negative",
+        "pii_redacted": false
+      },
+      {
+        "review_id": "c22677a45e1326f76ec1e4a093d8c5c1532db8550da14baf5d1e473b2a584a78",
+        "source": "play_store",
+        "rating": 1,
+        "title": null,
+        "text": "Review c22677a4: 1★ negative.",
+        "date": "2026-09-16T14:35:02Z",
+        "week_id": "2026-W38",
+        "app_version": "18.17.3",
+        "thumbs_up": 161,
+        "theme_id": "OTHER",
+        "theme_name": "Other",
+        "sentiment": "negative",
+        "pii_redacted": false
+      },
+      {
+        "review_id": "7f88cf87bce9574a2266398d22679eeb519fe0af4565e854f55e15ae5488d680",
+        "source": "play_store",
+        "rating": 3,
+        "title": null,
+        "text": "Review 7f88cf87: 3★ negative.",
+        "date": "2026-11-09T04:44:50Z",
+        "week_id": "2026-W46",
+        "app_version": "18.22.1",
+        "thumbs_up": 110,
+        "theme_id": "OTHER",
+        "theme_name": "Other",
+        "sentiment": "negative",
+        "pii_redacted": false
+      }
+    ]
+  },
+  "meta": {
+    "request_id": "f762dce9358741c6a09fe6f0f3e4f0f8",
+    "generated_at": "2026-12-02T20:39:06.603316Z",
+    "timezone": "Asia/Kolkata",
+    "api_version": "v1",
+    "run_week": "2026-W48"
+  }
+}

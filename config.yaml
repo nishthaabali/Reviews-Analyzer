@@ -1,0 +1,170 @@
+# Groww Weekly Review Pulse - configuration (architecture.md §7).
+# Any key can be overridden by an env var: PULSE_<SECTION>__<KEY>, e.g. PULSE_WINDOW__WEEKS=9.
+
+product:
+  name: Groww
+  play_store_app_id: com.nextbillion.groww
+  app_store_app_id: null          # set to Groww's numeric iOS app id to enable App Store reviews
+  country: in
+  lang: en
+
+window:
+  weeks: 10                       # must stay within 8-12
+
+ingest:
+  page_size: 200                  # reviews per Play Store page
+  max_pages: 100                  # hard stop for pagination
+  sleep_seconds: 1.0              # polite delay between pages ...
+  jitter_seconds: 0.5             # ... plus random jitter
+  max_retries: 4                  # per page, exponential backoff with jitter
+  backoff_base_seconds: 2.0
+  backoff_max_seconds: 60.0
+  min_reviews: 200                # below this, fall back to cached raw fetch / CSV
+  low_sample_reviews: 30          # below this, the note header flags a low sample size
+  abort_below_reviews: 10         # below this (after fallbacks), the run aborts
+  app_store_max_pages: 10         # Apple's public RSS serves at most 10 pages x 50
+  csv:                            # fallback import; only mapped columns are ever read
+    path: null                    # e.g. data/import/groww_reviews.csv
+    columns:                      # RawReview field -> CSV header (null = not present)
+      review_id: review_id
+      rating: rating
+      title: null
+      text: text
+      date: date
+      app_version: null
+      thumbs_up: null
+    date_format: null             # strptime format; null tries ISO-8601 + common formats
+    naive_timezone: IST           # timezone for dates without an offset: IST | UTC
+    delimiter: null               # null sniffs , ; tab |
+    max_invalid_share: 0.10       # abort the import if more rows than this are invalid
+
+clean:
+  min_words: 9                    # keep only reviews with more than 8 words
+  strip_emoji: true               # emojis are removed from text; emoji-only reviews drop out
+  english_only: true              # drop Hindi (Devanagari or romanized) and other languages
+  language:                       # deterministic detector, see src/pulse/clean/language.py
+    max_non_latin_share: 0.0      # any Devanagari, Tamil, Gujarati ... letters -> non-English
+    hinglish_min_markers: 2       # romanized-Hindi words needed, at least ...
+    hinglish_min_share: 0.10      # ... and at least this share of all words
+    min_english_share: 0.10       # fewer English function words than this -> not English
+    min_tokens_for_english_check: 6
+  redact_names: true              # "my name is ...", "Priya from support" -> [NAME]
+  spam_duplicate_threshold: 5     # this many identical copies are flagged as possible spam
+
+analysis:
+  max_themes: 5
+  top_themes: 3
+  quotes: 3
+  actions: 3
+  max_words: 250
+  clustering:                     # local ML step: no LLM, review text never leaves the machine
+    embedding_model: BAAI/bge-small-en-v1.5
+    k: 12                         # over-cluster; the LLM merges down to <= 5 themes
+    seed: 0
+    reps_per_cluster: 8           # reviews nearest each centre, sent to the profile call
+    rep_max_words: 40
+    min_reviews: 30               # below this, skip clustering; discovery reads reviews directly
+  classify_batch_size: 50         # upper bound; packing shrinks batches to fit the token budget
+  reuse_previous_labels: true     # carry last week's label when review text and theme are unchanged
+  request_token_budget: 7500      # every LLM request (reply allowance included) is sized under this
+  max_tokens:                     # reply allowance per call (reasoning tokens included)
+    profile: 1500
+    merge: 3500
+    classify: 2500
+    quotes: 1500
+    writer: 3500
+  big_cluster_share: 0.08         # coverage guard: specific clusters this big can't map to OTHER
+  min_theme_share: 0.03           # smaller themes are pruned in the refinement round
+  other_share_target: 0.20        # above this, one refinement round runs
+  other_share_warn: 0.25          # still above this after refinement: warn in the run summary
+  refine_rounds: 1
+  spotcheck_size: 30              # reviews exported to data/runs/<week>.spotcheck.csv
+  quote_min_words: 8              # a quote is one whole sentence of 8-40 words, never edited
+  quote_max_words: 40
+  quote_candidates: 8             # candidates shown to the quote picker per theme
+  seed_themes:
+    - Onboarding & KYC
+    - Payments & UPI
+    - Withdrawals & Redemptions
+    - App Performance & Bugs
+    - Customer Support
+    - Charges & Brokerage
+    - Mutual Funds & SIP
+    - IPO
+    - F&O & Trading
+
+llm:
+  provider: groq                  # groq | anthropic  (key: GROQ_API_KEY / ANTHROPIC_API_KEY in .env)
+  model: openai/gpt-oss-120b      # strict JSON schema + prompt caching on Groq
+  max_retries: 4                  # retries for 5xx / connection errors (rate limits wait instead)
+  timeout_seconds: 600
+  strict_json: true               # Groq constrained decoding against the output schema
+  rate_limit_max_wait_seconds: 120  # longer waits (e.g. daily cap hit) stop the stage; resume later
+  refusal_fallback: true          # anthropic only: server-side fallback model on refusals
+  effort:                         # low | medium | high (gpt-oss reasoning_effort; xhigh/max -> high)
+    profile: low                  # one small call per cluster
+    themes: medium                # merge call; kept below high so it fits Groq's 8K tokens/min
+    classify: low
+    quotes: low
+    writer: medium
+    delivery: low
+    smoke: low
+  pricing:                        # USD per million tokens (Groq gpt-oss-120b list price)
+    input: 0.33
+    output: 0.71
+    cache_read: 0.165             # cached input tokens are billed at 50%
+    cache_write: 0.0
+
+delivery:
+  docs_mode: append_to_master_doc # one Google Doc, created once; each week appended as a section
+  master_doc: null                # existing Doc ID/URL to append to; null = create on first delivery
+  master_doc_title: "Groww Weekly Review Pulse"
+  section_heading_format: "──── Week of {week_of} ({run_week}) ────"
+  draft_to: "nishthaabali@gmail.com"  # self or an alias; never a distribution list
+  subject_format: "Groww Review Pulse — Week of {week_of}"
+  max_tool_calls: 6               # delivery agent hard cap (create once + append + draft)
+  agent_max_tokens: 2000          # reply allowance per agent turn
+
+mcp:
+  # The project's gmail-docs MCP server (Docs + Gmail in one), deployed on Vercel.
+  # Its bearer token is PULSE_MCP_TOKEN in .env; Google credentials live on the server only.
+  server:
+    transport: streamable_http
+    url: https://reviews-analyzer-mcp-server.vercel.app/mcp
+    timeout_seconds: 60           # Vercel function limit; covers cold starts
+    connect_retries: 1            # connect/list_tools only; tool calls are never retried blindly
+  # send_email and replace_doc_content exist on the server but are never allowed here.
+  tool_allowlist: [create_doc, append_to_doc, create_draft]
+
+analytics:                        # dashboard numbers (implementation-plan.md Part 2)
+  min_week_sample: 30             # a weekly theme move is flagged only if both weeks have this many processed reviews ...
+  min_theme_week_count: 10        # ... and the theme has this many reviews in one of them ...
+  significant_change_pts: 0.05    # ... and its share moved at least this much (0.05 = 5 points)
+  featured_count: 5               # featured reviews per kind (best / worst)
+  featured_min_words: 12          # featured reviews are 12-150 words
+  featured_max_words: 150
+
+api:                              # the dashboard API: `pulse serve` (token: PULSE_ADMIN_TOKEN in .env)
+  host: 127.0.0.1                 # Railway: --host 0.0.0.0 --port $PORT on the command line
+  port: 8000
+  cors_origins:                   # the frontend's URLs; add the Vercel domain when deployed
+    - http://localhost:5173
+    - http://127.0.0.1:5173
+
+share:                            # read-only stakeholder links (pulse serve)
+  frontend_base_url: http://localhost:5173   # links are <this>/share/<token>; set the Vercel URL when deployed
+  default_days: 30                # a link expires after this many days unless asked otherwise ...
+  max_days: 90                    # ... never later than this, nor after the run's reviews are purged
+  rate_limit_per_minute: 60       # requests per client IP on /share routes
+
+schedule:                         # the automated weekly analysis: the ONLY way a run starts
+  weekday: monday                 # fired by .github/workflows/weekly-analysis.yml (keep its cron in step);
+  time: "09:00"                   # IST, 24-hour. The dashboard shows the next run, never starts one.
+  retry_every_hours: 3            # a run paused by Groq's daily cap resumes on these repeats ...
+  retry_for_days: 3               # ... for this many days after the weekly start
+
+storage:
+  data_dir: data
+  out_dir: out
+  db_path: data/pulse.db
+  retention_weeks: 12

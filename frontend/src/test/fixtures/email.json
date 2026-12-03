@@ -1,0 +1,15 @@
+{
+  "data": {
+    "run_week": "2026-W48",
+    "subject": "Groww Review Pulse — Week of 23 Nov",
+    "body": "Groww — Weekly Review Pulse (Week of 23 Nov 2026)\nPeriod: 14 Sep – 22 Nov 2026 · 1,147 reviews analysed · Avg ★2.9 · All 9,283 ratings: ★4.4\n\nOverall health is weak: 1,147 reviews, average rating 2.9, and three major negative themes dominate.\n\nTop Themes\n1. App Performance & Execution (16%) — App lag, freezes, crashes and wrong orders cause missed trades; rating 1.73.\n2. Onboarding & Support (11%) — Lengthy KYC, 7‑day PAN fetch, and unresponsive support; rating 1.46.\n3. Brokerage Fees & Pricing (9%) — High brokerage fees and unclear pricing make trading costlier; rating 2.28.\n\nWhat Users Said\n• “after opening the app not able to see anything” — ★1\n• “this app has taken more than 7 days just to fetch pan card details....” — ★1\n• “It's good for mutual fund but for F/O trading it's charge is too high compared to Kotak Mahindra app” — ★3\n\nAction Ideas\n1. Platform: Add crash monitoring and optimise order engine. Why: Stops missed trades and freezes (theme 1)\n2. Onboarding: Implement instant PAN verification and 2‑hour support SLA. Why: Reduces onboarding delay and improves response (theme 2)\n3. Pricing: Show clear fee breakdown and add low‑cost trader tier. Why: Clarifies costs and boosts competitiveness (theme 3)\n\nFull history, all weeks: https://docs.google.com/document/d/18pmWiO6EMap7R5dQgxE_RsIlSFRUiu4WsbzyUPGTTk0/edit\n",
+    "doc_url": "https://docs.google.com/document/d/18pmWiO6EMap7R5dQgxE_RsIlSFRUiu4WsbzyUPGTTk0/edit"
+  },
+  "meta": {
+    "request_id": "54db44ca7f4f415280c1352dc678f016",
+    "generated_at": "2026-12-02T20:39:06.769165Z",
+    "timezone": "Asia/Kolkata",
+    "api_version": "v1",
+    "run_week": "2026-W48"
+  }
+}

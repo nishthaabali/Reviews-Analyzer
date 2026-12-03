@@ -1,0 +1,176 @@
+{
+  "data": {
+    "run_week": "2026-W48",
+    "filter": {
+      "ratings": [
+        1
+      ]
+    },
+    "denominator": "processed_reviews",
+    "processed": 491,
+    "rated_count": 491,
+    "avg_rating": 1.0,
+    "collected": 949,
+    "excluded": 458,
+    "collected_avg_rating": 1.0,
+    "rating_distribution": {
+      "1": 491,
+      "2": 0,
+      "3": 0,
+      "4": 0,
+      "5": 0
+    },
+    "sentiment_distribution": {
+      "positive": 2,
+      "neutral": 6,
+      "negative": 483
+    },
+    "theme_distribution": [
+      {
+        "theme_id": "T2",
+        "name": "App Performance & Execution",
+        "count": 125,
+        "share": 0.2546,
+        "is_other": false,
+        "note_rank": 1
+      },
+      {
+        "theme_id": "T5",
+        "name": "Onboarding & Support",
+        "count": 107,
+        "share": 0.2179,
+        "is_other": false,
+        "note_rank": 2
+      },
+      {
+        "theme_id": "T3",
+        "name": "Withdrawals & Payments",
+        "count": 53,
+        "share": 0.1079,
+        "is_other": false,
+        "note_rank": null
+      },
+      {
+        "theme_id": "T4",
+        "name": "Brokerage Fees & Pricing",
+        "count": 53,
+        "share": 0.1079,
+        "is_other": false,
+        "note_rank": 3
+      },
+      {
+        "theme_id": "T1",
+        "name": "Chart & Trading Tools",
+        "count": 22,
+        "share": 0.0448,
+        "is_other": false,
+        "note_rank": null
+      },
+      {
+        "theme_id": "OTHER",
+        "name": "Other",
+        "count": 131,
+        "share": 0.2668,
+        "is_other": true,
+        "note_rank": null
+      }
+    ],
+    "other_breakdown": {
+      "OTHER": 101,
+      "GENERIC": 30
+    },
+    "weekly_volume": [
+      {
+        "week_id": "2026-W38",
+        "start_date": "2026-09-14",
+        "end_date": "2026-09-20",
+        "processed": 66,
+        "collected": 122,
+        "excluded": 56
+      },
+      {
+        "week_id": "2026-W39",
+        "start_date": "2026-09-21",
+        "end_date": "2026-09-27",
+        "processed": 63,
+        "collected": 123,
+        "excluded": 60
+      },
+      {
+        "week_id": "2026-W40",
+        "start_date": "2026-09-28",
+        "end_date": "2026-10-04",
+        "processed": 31,
+        "collected": 76,
+        "excluded": 45
+      },
+      {
+        "week_id": "2026-W41",
+        "start_date": "2026-10-05",
+        "end_date": "2026-10-11",
+        "processed": 57,
+        "collected": 99,
+        "excluded": 42
+      },
+      {
+        "week_id": "2026-W42",
+        "start_date": "2026-10-12",
+        "end_date": "2026-10-18",
+        "processed": 34,
+        "collected": 79,
+        "excluded": 45
+      },
+      {
+        "week_id": "2026-W43",
+        "start_date": "2026-10-19",
+        "end_date": "2026-10-25",
+        "processed": 47,
+        "collected": 89,
+        "excluded": 42
+      },
+      {
+        "week_id": "2026-W44",
+        "start_date": "2026-10-26",
+        "end_date": "2026-11-01",
+        "processed": 51,
+        "collected": 108,
+        "excluded": 57
+      },
+      {
+        "week_id": "2026-W45",
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-08",
+        "processed": 46,
+        "collected": 91,
+        "excluded": 45
+      },
+      {
+        "week_id": "2026-W46",
+        "start_date": "2026-11-09",
+        "end_date": "2026-11-15",
+        "processed": 51,
+        "collected": 89,
+        "excluded": 38
+      },
+      {
+        "week_id": "2026-W47",
+        "start_date": "2026-11-16",
+        "end_date": "2026-11-22",
+        "processed": 45,
+        "collected": 73,
+        "excluded": 28
+      }
+    ],
+    "exclusion_reasons": null,
+    "availability": {
+      "exclusion_reasons": "not_applicable_to_filter"
+    }
+  },
+  "meta": {
+    "request_id": "2cafa88fb727476795333842659c2268",
+    "generated_at": "2026-12-02T20:39:06.655214Z",
+    "timezone": "Asia/Kolkata",
+    "api_version": "v1",
+    "run_week": "2026-W48"
+  }
+}

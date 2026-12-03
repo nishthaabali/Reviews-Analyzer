@@ -1,0 +1,1893 @@
+{
+  "data": {
+    "analysis": {
+      "run_week": "2026-W48",
+      "status": "done",
+      "finalized_at": "2026-12-02T11:01:45.893745Z",
+      "product": {
+        "name": "Groww",
+        "package": "com.nextbillion.groww",
+        "country": "in"
+      },
+      "window": {
+        "start": "2026-09-14",
+        "end": "2026-11-22",
+        "weeks": 10
+      },
+      "weeks": [
+        {
+          "week_id": "2026-W38",
+          "start_date": "2026-09-14",
+          "end_date": "2026-09-20"
+        },
+        {
+          "week_id": "2026-W39",
+          "start_date": "2026-09-21",
+          "end_date": "2026-09-27"
+        },
+        {
+          "week_id": "2026-W40",
+          "start_date": "2026-09-28",
+          "end_date": "2026-10-04"
+        },
+        {
+          "week_id": "2026-W41",
+          "start_date": "2026-10-05",
+          "end_date": "2026-10-11"
+        },
+        {
+          "week_id": "2026-W42",
+          "start_date": "2026-10-12",
+          "end_date": "2026-10-18"
+        },
+        {
+          "week_id": "2026-W43",
+          "start_date": "2026-10-19",
+          "end_date": "2026-10-25"
+        },
+        {
+          "week_id": "2026-W44",
+          "start_date": "2026-10-26",
+          "end_date": "2026-11-01"
+        },
+        {
+          "week_id": "2026-W45",
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-08"
+        },
+        {
+          "week_id": "2026-W46",
+          "start_date": "2026-11-09",
+          "end_date": "2026-11-15"
+        },
+        {
+          "week_id": "2026-W47",
+          "start_date": "2026-11-16",
+          "end_date": "2026-11-22"
+        }
+      ],
+      "key_metrics": {
+        "collected": 9283,
+        "processed": 1147,
+        "excluded": 8136,
+        "rated_count": 1147,
+        "avg_rating": 2.9,
+        "collected_avg_rating": 4.42,
+        "other_share": 0.5004,
+        "availability": {}
+      }
+    },
+    "metrics": {
+      "run_week": "2026-W48",
+      "filter": {},
+      "denominator": "processed_reviews",
+      "processed": 1147,
+      "rated_count": 1147,
+      "avg_rating": 2.9,
+      "collected": 9283,
+      "excluded": 8136,
+      "collected_avg_rating": 4.42,
+      "rating_distribution": {
+        "1": 491,
+        "2": 60,
+        "3": 79,
+        "4": 102,
+        "5": 415
+      },
+      "sentiment_distribution": {
+        "positive": 354,
+        "neutral": 127,
+        "negative": 666
+      },
+      "theme_distribution": [
+        {
+          "theme_id": "T2",
+          "name": "App Performance & Execution",
+          "count": 184,
+          "share": 0.1604,
+          "is_other": false,
+          "note_rank": 1
+        },
+        {
+          "theme_id": "T5",
+          "name": "Onboarding & Support",
+          "count": 128,
+          "share": 0.1116,
+          "is_other": false,
+          "note_rank": 2
+        },
+        {
+          "theme_id": "T4",
+          "name": "Brokerage Fees & Pricing",
+          "count": 98,
+          "share": 0.0854,
+          "is_other": false,
+          "note_rank": 3
+        },
+        {
+          "theme_id": "T1",
+          "name": "Chart & Trading Tools",
+          "count": 96,
+          "share": 0.0837,
+          "is_other": false,
+          "note_rank": null
+        },
+        {
+          "theme_id": "T3",
+          "name": "Withdrawals & Payments",
+          "count": 67,
+          "share": 0.0584,
+          "is_other": false,
+          "note_rank": null
+        },
+        {
+          "theme_id": "OTHER",
+          "name": "Other",
+          "count": 574,
+          "share": 0.5004,
+          "is_other": true,
+          "note_rank": null
+        }
+      ],
+      "other_breakdown": {
+        "OTHER": 221,
+        "GENERIC": 353
+      },
+      "weekly_volume": [
+        {
+          "week_id": "2026-W38",
+          "start_date": "2026-09-14",
+          "end_date": "2026-09-20",
+          "processed": 143,
+          "collected": 997,
+          "excluded": 854
+        },
+        {
+          "week_id": "2026-W39",
+          "start_date": "2026-09-21",
+          "end_date": "2026-09-27",
+          "processed": 143,
+          "collected": 1048,
+          "excluded": 905
+        },
+        {
+          "week_id": "2026-W40",
+          "start_date": "2026-09-28",
+          "end_date": "2026-10-04",
+          "processed": 81,
+          "collected": 864,
+          "excluded": 783
+        },
+        {
+          "week_id": "2026-W41",
+          "start_date": "2026-10-05",
+          "end_date": "2026-10-11",
+          "processed": 133,
+          "collected": 893,
+          "excluded": 760
+        },
+        {
+          "week_id": "2026-W42",
+          "start_date": "2026-10-12",
+          "end_date": "2026-10-18",
+          "processed": 104,
+          "collected": 885,
+          "excluded": 781
+        },
+        {
+          "week_id": "2026-W43",
+          "start_date": "2026-10-19",
+          "end_date": "2026-10-25",
+          "processed": 101,
+          "collected": 889,
+          "excluded": 788
+        },
+        {
+          "week_id": "2026-W44",
+          "start_date": "2026-10-26",
+          "end_date": "2026-11-01",
+          "processed": 127,
+          "collected": 1004,
+          "excluded": 877
+        },
+        {
+          "week_id": "2026-W45",
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-08",
+          "processed": 93,
+          "collected": 941,
+          "excluded": 848
+        },
+        {
+          "week_id": "2026-W46",
+          "start_date": "2026-11-09",
+          "end_date": "2026-11-15",
+          "processed": 125,
+          "collected": 928,
+          "excluded": 803
+        },
+        {
+          "week_id": "2026-W47",
+          "start_date": "2026-11-16",
+          "end_date": "2026-11-22",
+          "processed": 97,
+          "collected": 834,
+          "excluded": 737
+        }
+      ],
+      "exclusion_reasons": {
+        "duplicate": 0,
+        "emoji_only": 243,
+        "empty": 2,
+        "hinglish": 158,
+        "non_latin_script": 51,
+        "not_english": 12,
+        "too_short": 7670
+      },
+      "availability": {}
+    },
+    "themes": [
+      {
+        "theme_id": "T2",
+        "name": "App Performance & Execution",
+        "is_other": false,
+        "summary": "Issues with app lag, freezes, crashes, slow loading and incorrect order handling causing missed trades.",
+        "includes": [
+          "crashes",
+          "lag",
+          "freezes",
+          "wrong order execution"
+        ],
+        "excludes": [
+          "chart tool requests",
+          "withdrawal delays",
+          "brokerage fees",
+          "onboarding",
+          "support"
+        ],
+        "keywords": [
+          "crash",
+          "lag",
+          "freeze",
+          "order execution",
+          "performance",
+          "bug"
+        ],
+        "count": 184,
+        "share": 0.1604,
+        "avg_rating": 1.73,
+        "neg_share": 0.9891,
+        "note_rank": 1,
+        "availability": {}
+      },
+      {
+        "theme_id": "T5",
+        "name": "Onboarding & Support",
+        "is_other": false,
+        "summary": "Frustrations with mandatory KYC onboarding steps and unresponsive or poor customer support experiences.",
+        "includes": [
+          "KYC verification delays",
+          "account creation hurdles",
+          "slow or no support replies"
+        ],
+        "excludes": [
+          "app performance",
+          "withdrawals",
+          "pricing",
+          "chart tools"
+        ],
+        "keywords": [
+          "KYC",
+          "onboarding",
+          "verification",
+          "support",
+          "customer service",
+          "account creation"
+        ],
+        "count": 128,
+        "share": 0.1116,
+        "avg_rating": 1.46,
+        "neg_share": 0.9531,
+        "note_rank": 2,
+        "availability": {}
+      },
+      {
+        "theme_id": "T4",
+        "name": "Brokerage Fees & Pricing",
+        "is_other": false,
+        "summary": "Complaints about high brokerage charges, unclear fee structures and expensive trade costs compared to competitors.",
+        "includes": [
+          "high brokerage",
+          "hidden fees",
+          "pricing complaints"
+        ],
+        "excludes": [
+          "app performance",
+          "withdrawals",
+          "chart tools",
+          "onboarding",
+          "support"
+        ],
+        "keywords": [
+          "brokerage",
+          "fees",
+          "pricing",
+          "charges",
+          "cost",
+          "compare"
+        ],
+        "count": 98,
+        "share": 0.0854,
+        "avg_rating": 2.28,
+        "neg_share": 0.9082,
+        "note_rank": 3,
+        "availability": {}
+      },
+      {
+        "theme_id": "T1",
+        "name": "Chart & Trading Tools",
+        "is_other": false,
+        "summary": "Requests for richer charting features, saved layouts, profit/stop‑loss sliders and additional technical indicators.",
+        "includes": [
+          "indicator additions",
+          "layout saving",
+          "P/L tools"
+        ],
+        "excludes": [
+          "app crashes",
+          "order execution bugs",
+          "pricing",
+          "onboarding",
+          "support"
+        ],
+        "keywords": [
+          "chart",
+          "indicators",
+          "tools",
+          "profit",
+          "stop‑loss",
+          "layout",
+          "trading view"
+        ],
+        "count": 96,
+        "share": 0.0837,
+        "avg_rating": 3.28,
+        "neg_share": 0.4375,
+        "note_rank": null,
+        "availability": {}
+      },
+      {
+        "theme_id": "T3",
+        "name": "Withdrawals & Payments",
+        "is_other": false,
+        "summary": "Delays, failures and missing funds when withdrawing to bank accounts, including unresponsive support for payment issues.",
+        "includes": [
+          "withdrawal delays",
+          "failed transfers",
+          "missing money"
+        ],
+        "excludes": [
+          "app performance",
+          "chart tools",
+          "pricing",
+          "onboarding",
+          "unrelated support"
+        ],
+        "keywords": [
+          "withdrawal",
+          "payment",
+          "bank transfer",
+          "delay",
+          "failed",
+          "funds"
+        ],
+        "count": 67,
+        "share": 0.0584,
+        "avg_rating": 1.52,
+        "neg_share": 1.0,
+        "note_rank": null,
+        "availability": {}
+      },
+      {
+        "theme_id": "OTHER",
+        "name": "Other",
+        "is_other": true,
+        "summary": "Specific issues no theme covers (OTHER) and general praise or anger with no topic (GENERIC).",
+        "includes": [],
+        "excludes": [],
+        "keywords": [],
+        "count": 574,
+        "share": 0.5004,
+        "avg_rating": 3.81,
+        "neg_share": 0.2857,
+        "note_rank": null,
+        "availability": {}
+      }
+    ],
+    "weekly": {
+      "run_week": "2026-W48",
+      "weeks": [
+        {
+          "week_id": "2026-W38",
+          "start_date": "2026-09-14",
+          "end_date": "2026-09-20",
+          "collected": 997,
+          "processed": 143,
+          "excluded": 854,
+          "rated_count": 143,
+          "avg_rating": 2.78,
+          "collected_avg_rating": 4.35,
+          "sentiment": {
+            "positive": 43,
+            "neutral": 12,
+            "negative": 88
+          },
+          "top_theme": {
+            "theme_id": "T2",
+            "name": "App Performance & Execution",
+            "count": 26,
+            "share": 0.1818,
+            "is_other": false,
+            "note_rank": null
+          },
+          "other": {
+            "theme_id": "OTHER",
+            "name": "Other",
+            "count": 63,
+            "share": 0.4406,
+            "is_other": true,
+            "note_rank": null
+          },
+          "themes": [
+            {
+              "theme_id": "T1",
+              "name": "Chart & Trading Tools",
+              "is_other": false,
+              "count": 11,
+              "share": 0.0769,
+              "previous_count": null,
+              "previous_share": null,
+              "share_change": null,
+              "significant": null,
+              "reason": "no_previous_week"
+            },
+            {
+              "theme_id": "T2",
+              "name": "App Performance & Execution",
+              "is_other": false,
+              "count": 26,
+              "share": 0.1818,
+              "previous_count": null,
+              "previous_share": null,
+              "share_change": null,
+              "significant": null,
+              "reason": "no_previous_week"
+            },
+            {
+              "theme_id": "T3",
+              "name": "Withdrawals & Payments",
+              "is_other": false,
+              "count": 7,
+              "share": 0.049,
+              "previous_count": null,
+              "previous_share": null,
+              "share_change": null,
+              "significant": null,
+              "reason": "no_previous_week"
+            },
+            {
+              "theme_id": "T4",
+              "name": "Brokerage Fees & Pricing",
+              "is_other": false,
+              "count": 12,
+              "share": 0.0839,
+              "previous_count": null,
+              "previous_share": null,
+              "share_change": null,
+              "significant": null,
+              "reason": "no_previous_week"
+            },
+            {
+              "theme_id": "T5",
+              "name": "Onboarding & Support",
+              "is_other": false,
+              "count": 24,
+              "share": 0.1678,
+              "previous_count": null,
+              "previous_share": null,
+              "share_change": null,
+              "significant": null,
+              "reason": "no_previous_week"
+            },
+            {
+              "theme_id": "OTHER",
+              "name": "Other",
+              "is_other": true,
+              "count": 63,
+              "share": 0.4406,
+              "previous_count": null,
+              "previous_share": null,
+              "share_change": null,
+              "significant": null,
+              "reason": "no_previous_week"
+            }
+          ],
+          "availability": {}
+        },
+        {
+          "week_id": "2026-W39",
+          "start_date": "2026-09-21",
+          "end_date": "2026-09-27",
+          "collected": 1048,
+          "processed": 143,
+          "excluded": 905,
+          "rated_count": 143,
+          "avg_rating": 2.8,
+          "collected_avg_rating": 4.36,
+          "sentiment": {
+            "positive": 36,
+            "neutral": 20,
+            "negative": 87
+          },
+          "top_theme": {
+            "theme_id": "T2",
+            "name": "App Performance & Execution",
+            "count": 28,
+            "share": 0.1958,
+            "is_other": false,
+            "note_rank": null
+          },
+          "other": {
+            "theme_id": "OTHER",
+            "name": "Other",
+            "count": 61,
+            "share": 0.4266,
+            "is_other": true,
+            "note_rank": null
+          },
+          "themes": [
+            {
+              "theme_id": "T1",
+              "name": "Chart & Trading Tools",
+              "is_other": false,
+              "count": 13,
+              "share": 0.0909,
+              "previous_count": 11,
+              "previous_share": 0.0769,
+              "share_change": 0.014,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T2",
+              "name": "App Performance & Execution",
+              "is_other": false,
+              "count": 28,
+              "share": 0.1958,
+              "previous_count": 26,
+              "previous_share": 0.1818,
+              "share_change": 0.014,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T3",
+              "name": "Withdrawals & Payments",
+              "is_other": false,
+              "count": 9,
+              "share": 0.0629,
+              "previous_count": 7,
+              "previous_share": 0.049,
+              "share_change": 0.014,
+              "significant": null,
+              "reason": "insufficient_sample"
+            },
+            {
+              "theme_id": "T4",
+              "name": "Brokerage Fees & Pricing",
+              "is_other": false,
+              "count": 9,
+              "share": 0.0629,
+              "previous_count": 12,
+              "previous_share": 0.0839,
+              "share_change": -0.021,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T5",
+              "name": "Onboarding & Support",
+              "is_other": false,
+              "count": 23,
+              "share": 0.1608,
+              "previous_count": 24,
+              "previous_share": 0.1678,
+              "share_change": -0.007,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "OTHER",
+              "name": "Other",
+              "is_other": true,
+              "count": 61,
+              "share": 0.4266,
+              "previous_count": 63,
+              "previous_share": 0.4406,
+              "share_change": -0.014,
+              "significant": false,
+              "reason": null
+            }
+          ],
+          "availability": {}
+        },
+        {
+          "week_id": "2026-W40",
+          "start_date": "2026-09-28",
+          "end_date": "2026-10-04",
+          "collected": 864,
+          "processed": 81,
+          "excluded": 783,
+          "rated_count": 81,
+          "avg_rating": 3.06,
+          "collected_avg_rating": 4.48,
+          "sentiment": {
+            "positive": 25,
+            "neutral": 11,
+            "negative": 45
+          },
+          "top_theme": {
+            "theme_id": "T1",
+            "name": "Chart & Trading Tools",
+            "count": 10,
+            "share": 0.1235,
+            "is_other": false,
+            "note_rank": null
+          },
+          "other": {
+            "theme_id": "OTHER",
+            "name": "Other",
+            "count": 43,
+            "share": 0.5309,
+            "is_other": true,
+            "note_rank": null
+          },
+          "themes": [
+            {
+              "theme_id": "T1",
+              "name": "Chart & Trading Tools",
+              "is_other": false,
+              "count": 10,
+              "share": 0.1235,
+              "previous_count": 13,
+              "previous_share": 0.0909,
+              "share_change": 0.0325,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T2",
+              "name": "App Performance & Execution",
+              "is_other": false,
+              "count": 9,
+              "share": 0.1111,
+              "previous_count": 28,
+              "previous_share": 0.1958,
+              "share_change": -0.0847,
+              "significant": true,
+              "reason": null
+            },
+            {
+              "theme_id": "T3",
+              "name": "Withdrawals & Payments",
+              "is_other": false,
+              "count": 3,
+              "share": 0.037,
+              "previous_count": 9,
+              "previous_share": 0.0629,
+              "share_change": -0.0259,
+              "significant": null,
+              "reason": "insufficient_sample"
+            },
+            {
+              "theme_id": "T4",
+              "name": "Brokerage Fees & Pricing",
+              "is_other": false,
+              "count": 7,
+              "share": 0.0864,
+              "previous_count": 9,
+              "previous_share": 0.0629,
+              "share_change": 0.0235,
+              "significant": null,
+              "reason": "insufficient_sample"
+            },
+            {
+              "theme_id": "T5",
+              "name": "Onboarding & Support",
+              "is_other": false,
+              "count": 9,
+              "share": 0.1111,
+              "previous_count": 23,
+              "previous_share": 0.1608,
+              "share_change": -0.0497,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "OTHER",
+              "name": "Other",
+              "is_other": true,
+              "count": 43,
+              "share": 0.5309,
+              "previous_count": 61,
+              "previous_share": 0.4266,
+              "share_change": 0.1043,
+              "significant": true,
+              "reason": null
+            }
+          ],
+          "availability": {}
+        },
+        {
+          "week_id": "2026-W41",
+          "start_date": "2026-10-05",
+          "end_date": "2026-10-11",
+          "collected": 893,
+          "processed": 133,
+          "excluded": 760,
+          "rated_count": 133,
+          "avg_rating": 3.05,
+          "collected_avg_rating": 4.39,
+          "sentiment": {
+            "positive": 39,
+            "neutral": 14,
+            "negative": 80
+          },
+          "top_theme": {
+            "theme_id": "T2",
+            "name": "App Performance & Execution",
+            "count": 23,
+            "share": 0.1729,
+            "is_other": false,
+            "note_rank": null
+          },
+          "other": {
+            "theme_id": "OTHER",
+            "name": "Other",
+            "count": 67,
+            "share": 0.5038,
+            "is_other": true,
+            "note_rank": null
+          },
+          "themes": [
+            {
+              "theme_id": "T1",
+              "name": "Chart & Trading Tools",
+              "is_other": false,
+              "count": 10,
+              "share": 0.0752,
+              "previous_count": 10,
+              "previous_share": 0.1235,
+              "share_change": -0.0483,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T2",
+              "name": "App Performance & Execution",
+              "is_other": false,
+              "count": 23,
+              "share": 0.1729,
+              "previous_count": 9,
+              "previous_share": 0.1111,
+              "share_change": 0.0618,
+              "significant": true,
+              "reason": null
+            },
+            {
+              "theme_id": "T3",
+              "name": "Withdrawals & Payments",
+              "is_other": false,
+              "count": 8,
+              "share": 0.0602,
+              "previous_count": 3,
+              "previous_share": 0.037,
+              "share_change": 0.0231,
+              "significant": null,
+              "reason": "insufficient_sample"
+            },
+            {
+              "theme_id": "T4",
+              "name": "Brokerage Fees & Pricing",
+              "is_other": false,
+              "count": 12,
+              "share": 0.0902,
+              "previous_count": 7,
+              "previous_share": 0.0864,
+              "share_change": 0.0038,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T5",
+              "name": "Onboarding & Support",
+              "is_other": false,
+              "count": 13,
+              "share": 0.0977,
+              "previous_count": 9,
+              "previous_share": 0.1111,
+              "share_change": -0.0134,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "OTHER",
+              "name": "Other",
+              "is_other": true,
+              "count": 67,
+              "share": 0.5038,
+              "previous_count": 43,
+              "previous_share": 0.5309,
+              "share_change": -0.0271,
+              "significant": false,
+              "reason": null
+            }
+          ],
+          "availability": {}
+        },
+        {
+          "week_id": "2026-W42",
+          "start_date": "2026-10-12",
+          "end_date": "2026-10-18",
+          "collected": 885,
+          "processed": 104,
+          "excluded": 781,
+          "rated_count": 104,
+          "avg_rating": 3.12,
+          "collected_avg_rating": 4.45,
+          "sentiment": {
+            "positive": 39,
+            "neutral": 11,
+            "negative": 54
+          },
+          "top_theme": {
+            "theme_id": "T2",
+            "name": "App Performance & Execution",
+            "count": 16,
+            "share": 0.1538,
+            "is_other": false,
+            "note_rank": null
+          },
+          "other": {
+            "theme_id": "OTHER",
+            "name": "Other",
+            "count": 54,
+            "share": 0.5192,
+            "is_other": true,
+            "note_rank": null
+          },
+          "themes": [
+            {
+              "theme_id": "T1",
+              "name": "Chart & Trading Tools",
+              "is_other": false,
+              "count": 7,
+              "share": 0.0673,
+              "previous_count": 10,
+              "previous_share": 0.0752,
+              "share_change": -0.0079,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T2",
+              "name": "App Performance & Execution",
+              "is_other": false,
+              "count": 16,
+              "share": 0.1538,
+              "previous_count": 23,
+              "previous_share": 0.1729,
+              "share_change": -0.0191,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T3",
+              "name": "Withdrawals & Payments",
+              "is_other": false,
+              "count": 6,
+              "share": 0.0577,
+              "previous_count": 8,
+              "previous_share": 0.0602,
+              "share_change": -0.0025,
+              "significant": null,
+              "reason": "insufficient_sample"
+            },
+            {
+              "theme_id": "T4",
+              "name": "Brokerage Fees & Pricing",
+              "is_other": false,
+              "count": 8,
+              "share": 0.0769,
+              "previous_count": 12,
+              "previous_share": 0.0902,
+              "share_change": -0.0133,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T5",
+              "name": "Onboarding & Support",
+              "is_other": false,
+              "count": 13,
+              "share": 0.125,
+              "previous_count": 13,
+              "previous_share": 0.0977,
+              "share_change": 0.0273,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "OTHER",
+              "name": "Other",
+              "is_other": true,
+              "count": 54,
+              "share": 0.5192,
+              "previous_count": 67,
+              "previous_share": 0.5038,
+              "share_change": 0.0155,
+              "significant": false,
+              "reason": null
+            }
+          ],
+          "availability": {}
+        },
+        {
+          "week_id": "2026-W43",
+          "start_date": "2026-10-19",
+          "end_date": "2026-10-25",
+          "collected": 889,
+          "processed": 101,
+          "excluded": 788,
+          "rated_count": 101,
+          "avg_rating": 2.7,
+          "collected_avg_rating": 4.42,
+          "sentiment": {
+            "positive": 22,
+            "neutral": 14,
+            "negative": 65
+          },
+          "top_theme": {
+            "theme_id": "T5",
+            "name": "Onboarding & Support",
+            "count": 17,
+            "share": 0.1683,
+            "is_other": false,
+            "note_rank": null
+          },
+          "other": {
+            "theme_id": "OTHER",
+            "name": "Other",
+            "count": 41,
+            "share": 0.4059,
+            "is_other": true,
+            "note_rank": null
+          },
+          "themes": [
+            {
+              "theme_id": "T1",
+              "name": "Chart & Trading Tools",
+              "is_other": false,
+              "count": 12,
+              "share": 0.1188,
+              "previous_count": 7,
+              "previous_share": 0.0673,
+              "share_change": 0.0515,
+              "significant": true,
+              "reason": null
+            },
+            {
+              "theme_id": "T2",
+              "name": "App Performance & Execution",
+              "is_other": false,
+              "count": 15,
+              "share": 0.1485,
+              "previous_count": 16,
+              "previous_share": 0.1538,
+              "share_change": -0.0053,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T3",
+              "name": "Withdrawals & Payments",
+              "is_other": false,
+              "count": 7,
+              "share": 0.0693,
+              "previous_count": 6,
+              "previous_share": 0.0577,
+              "share_change": 0.0116,
+              "significant": null,
+              "reason": "insufficient_sample"
+            },
+            {
+              "theme_id": "T4",
+              "name": "Brokerage Fees & Pricing",
+              "is_other": false,
+              "count": 9,
+              "share": 0.0891,
+              "previous_count": 8,
+              "previous_share": 0.0769,
+              "share_change": 0.0122,
+              "significant": null,
+              "reason": "insufficient_sample"
+            },
+            {
+              "theme_id": "T5",
+              "name": "Onboarding & Support",
+              "is_other": false,
+              "count": 17,
+              "share": 0.1683,
+              "previous_count": 13,
+              "previous_share": 0.125,
+              "share_change": 0.0433,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "OTHER",
+              "name": "Other",
+              "is_other": true,
+              "count": 41,
+              "share": 0.4059,
+              "previous_count": 54,
+              "previous_share": 0.5192,
+              "share_change": -0.1133,
+              "significant": true,
+              "reason": null
+            }
+          ],
+          "availability": {}
+        },
+        {
+          "week_id": "2026-W44",
+          "start_date": "2026-10-26",
+          "end_date": "2026-11-01",
+          "collected": 1004,
+          "processed": 127,
+          "excluded": 877,
+          "rated_count": 127,
+          "avg_rating": 3.03,
+          "collected_avg_rating": 4.41,
+          "sentiment": {
+            "positive": 46,
+            "neutral": 14,
+            "negative": 67
+          },
+          "top_theme": {
+            "theme_id": "T2",
+            "name": "App Performance & Execution",
+            "count": 27,
+            "share": 0.2126,
+            "is_other": false,
+            "note_rank": null
+          },
+          "other": {
+            "theme_id": "OTHER",
+            "name": "Other",
+            "count": 75,
+            "share": 0.5906,
+            "is_other": true,
+            "note_rank": null
+          },
+          "themes": [
+            {
+              "theme_id": "T1",
+              "name": "Chart & Trading Tools",
+              "is_other": false,
+              "count": 9,
+              "share": 0.0709,
+              "previous_count": 12,
+              "previous_share": 0.1188,
+              "share_change": -0.0479,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T2",
+              "name": "App Performance & Execution",
+              "is_other": false,
+              "count": 27,
+              "share": 0.2126,
+              "previous_count": 15,
+              "previous_share": 0.1485,
+              "share_change": 0.0641,
+              "significant": true,
+              "reason": null
+            },
+            {
+              "theme_id": "T3",
+              "name": "Withdrawals & Payments",
+              "is_other": false,
+              "count": 3,
+              "share": 0.0236,
+              "previous_count": 7,
+              "previous_share": 0.0693,
+              "share_change": -0.0457,
+              "significant": null,
+              "reason": "insufficient_sample"
+            },
+            {
+              "theme_id": "T4",
+              "name": "Brokerage Fees & Pricing",
+              "is_other": false,
+              "count": 9,
+              "share": 0.0709,
+              "previous_count": 9,
+              "previous_share": 0.0891,
+              "share_change": -0.0182,
+              "significant": null,
+              "reason": "insufficient_sample"
+            },
+            {
+              "theme_id": "T5",
+              "name": "Onboarding & Support",
+              "is_other": false,
+              "count": 4,
+              "share": 0.0315,
+              "previous_count": 17,
+              "previous_share": 0.1683,
+              "share_change": -0.1368,
+              "significant": true,
+              "reason": null
+            },
+            {
+              "theme_id": "OTHER",
+              "name": "Other",
+              "is_other": true,
+              "count": 75,
+              "share": 0.5906,
+              "previous_count": 41,
+              "previous_share": 0.4059,
+              "share_change": 0.1846,
+              "significant": true,
+              "reason": null
+            }
+          ],
+          "availability": {}
+        },
+        {
+          "week_id": "2026-W45",
+          "start_date": "2026-11-02",
+          "end_date": "2026-11-08",
+          "collected": 941,
+          "processed": 93,
+          "excluded": 848,
+          "rated_count": 93,
+          "avg_rating": 2.66,
+          "collected_avg_rating": 4.46,
+          "sentiment": {
+            "positive": 29,
+            "neutral": 6,
+            "negative": 58
+          },
+          "top_theme": {
+            "theme_id": "T2",
+            "name": "App Performance & Execution",
+            "count": 12,
+            "share": 0.129,
+            "is_other": false,
+            "note_rank": null
+          },
+          "other": {
+            "theme_id": "OTHER",
+            "name": "Other",
+            "count": 47,
+            "share": 0.5054,
+            "is_other": true,
+            "note_rank": null
+          },
+          "themes": [
+            {
+              "theme_id": "T1",
+              "name": "Chart & Trading Tools",
+              "is_other": false,
+              "count": 5,
+              "share": 0.0538,
+              "previous_count": 9,
+              "previous_share": 0.0709,
+              "share_change": -0.0171,
+              "significant": null,
+              "reason": "insufficient_sample"
+            },
+            {
+              "theme_id": "T2",
+              "name": "App Performance & Execution",
+              "is_other": false,
+              "count": 12,
+              "share": 0.129,
+              "previous_count": 27,
+              "previous_share": 0.2126,
+              "share_change": -0.0836,
+              "significant": true,
+              "reason": null
+            },
+            {
+              "theme_id": "T3",
+              "name": "Withdrawals & Payments",
+              "is_other": false,
+              "count": 10,
+              "share": 0.1075,
+              "previous_count": 3,
+              "previous_share": 0.0236,
+              "share_change": 0.0839,
+              "significant": true,
+              "reason": null
+            },
+            {
+              "theme_id": "T4",
+              "name": "Brokerage Fees & Pricing",
+              "is_other": false,
+              "count": 9,
+              "share": 0.0968,
+              "previous_count": 9,
+              "previous_share": 0.0709,
+              "share_change": 0.0259,
+              "significant": null,
+              "reason": "insufficient_sample"
+            },
+            {
+              "theme_id": "T5",
+              "name": "Onboarding & Support",
+              "is_other": false,
+              "count": 10,
+              "share": 0.1075,
+              "previous_count": 4,
+              "previous_share": 0.0315,
+              "share_change": 0.076,
+              "significant": true,
+              "reason": null
+            },
+            {
+              "theme_id": "OTHER",
+              "name": "Other",
+              "is_other": true,
+              "count": 47,
+              "share": 0.5054,
+              "previous_count": 75,
+              "previous_share": 0.5906,
+              "share_change": -0.0852,
+              "significant": true,
+              "reason": null
+            }
+          ],
+          "availability": {}
+        },
+        {
+          "week_id": "2026-W46",
+          "start_date": "2026-11-09",
+          "end_date": "2026-11-15",
+          "collected": 928,
+          "processed": 125,
+          "excluded": 803,
+          "rated_count": 125,
+          "avg_rating": 2.94,
+          "collected_avg_rating": 4.42,
+          "sentiment": {
+            "positive": 41,
+            "neutral": 16,
+            "negative": 68
+          },
+          "top_theme": {
+            "theme_id": "T2",
+            "name": "App Performance & Execution",
+            "count": 16,
+            "share": 0.128,
+            "is_other": false,
+            "note_rank": null
+          },
+          "other": {
+            "theme_id": "OTHER",
+            "name": "Other",
+            "count": 67,
+            "share": 0.536,
+            "is_other": true,
+            "note_rank": null
+          },
+          "themes": [
+            {
+              "theme_id": "T1",
+              "name": "Chart & Trading Tools",
+              "is_other": false,
+              "count": 11,
+              "share": 0.088,
+              "previous_count": 5,
+              "previous_share": 0.0538,
+              "share_change": 0.0342,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T2",
+              "name": "App Performance & Execution",
+              "is_other": false,
+              "count": 16,
+              "share": 0.128,
+              "previous_count": 12,
+              "previous_share": 0.129,
+              "share_change": -0.001,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T3",
+              "name": "Withdrawals & Payments",
+              "is_other": false,
+              "count": 7,
+              "share": 0.056,
+              "previous_count": 10,
+              "previous_share": 0.1075,
+              "share_change": -0.0515,
+              "significant": true,
+              "reason": null
+            },
+            {
+              "theme_id": "T4",
+              "name": "Brokerage Fees & Pricing",
+              "is_other": false,
+              "count": 14,
+              "share": 0.112,
+              "previous_count": 9,
+              "previous_share": 0.0968,
+              "share_change": 0.0152,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T5",
+              "name": "Onboarding & Support",
+              "is_other": false,
+              "count": 10,
+              "share": 0.08,
+              "previous_count": 10,
+              "previous_share": 0.1075,
+              "share_change": -0.0275,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "OTHER",
+              "name": "Other",
+              "is_other": true,
+              "count": 67,
+              "share": 0.536,
+              "previous_count": 47,
+              "previous_share": 0.5054,
+              "share_change": 0.0306,
+              "significant": false,
+              "reason": null
+            }
+          ],
+          "availability": {}
+        },
+        {
+          "week_id": "2026-W47",
+          "start_date": "2026-11-16",
+          "end_date": "2026-11-22",
+          "collected": 834,
+          "processed": 97,
+          "excluded": 737,
+          "rated_count": 97,
+          "avg_rating": 2.91,
+          "collected_avg_rating": 4.49,
+          "sentiment": {
+            "positive": 34,
+            "neutral": 9,
+            "negative": 54
+          },
+          "top_theme": {
+            "theme_id": "T2",
+            "name": "App Performance & Execution",
+            "count": 12,
+            "share": 0.1237,
+            "is_other": false,
+            "note_rank": null
+          },
+          "other": {
+            "theme_id": "OTHER",
+            "name": "Other",
+            "count": 56,
+            "share": 0.5773,
+            "is_other": true,
+            "note_rank": null
+          },
+          "themes": [
+            {
+              "theme_id": "T1",
+              "name": "Chart & Trading Tools",
+              "is_other": false,
+              "count": 8,
+              "share": 0.0825,
+              "previous_count": 11,
+              "previous_share": 0.088,
+              "share_change": -0.0055,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T2",
+              "name": "App Performance & Execution",
+              "is_other": false,
+              "count": 12,
+              "share": 0.1237,
+              "previous_count": 16,
+              "previous_share": 0.128,
+              "share_change": -0.0043,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T3",
+              "name": "Withdrawals & Payments",
+              "is_other": false,
+              "count": 7,
+              "share": 0.0722,
+              "previous_count": 7,
+              "previous_share": 0.056,
+              "share_change": 0.0162,
+              "significant": null,
+              "reason": "insufficient_sample"
+            },
+            {
+              "theme_id": "T4",
+              "name": "Brokerage Fees & Pricing",
+              "is_other": false,
+              "count": 9,
+              "share": 0.0928,
+              "previous_count": 14,
+              "previous_share": 0.112,
+              "share_change": -0.0192,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "T5",
+              "name": "Onboarding & Support",
+              "is_other": false,
+              "count": 5,
+              "share": 0.0515,
+              "previous_count": 10,
+              "previous_share": 0.08,
+              "share_change": -0.0285,
+              "significant": false,
+              "reason": null
+            },
+            {
+              "theme_id": "OTHER",
+              "name": "Other",
+              "is_other": true,
+              "count": 56,
+              "share": 0.5773,
+              "previous_count": 67,
+              "previous_share": 0.536,
+              "share_change": 0.0413,
+              "significant": false,
+              "reason": null
+            }
+          ],
+          "availability": {}
+        }
+      ],
+      "wow": {
+        "week_id": "2026-W47",
+        "previous_week_id": "2026-W46",
+        "changes": [
+          {
+            "theme_id": "T1",
+            "name": "Chart & Trading Tools",
+            "is_other": false,
+            "count": 8,
+            "share": 0.0825,
+            "previous_count": 11,
+            "previous_share": 0.088,
+            "share_change": -0.0055,
+            "significant": false,
+            "reason": null
+          },
+          {
+            "theme_id": "T2",
+            "name": "App Performance & Execution",
+            "is_other": false,
+            "count": 12,
+            "share": 0.1237,
+            "previous_count": 16,
+            "previous_share": 0.128,
+            "share_change": -0.0043,
+            "significant": false,
+            "reason": null
+          },
+          {
+            "theme_id": "T3",
+            "name": "Withdrawals & Payments",
+            "is_other": false,
+            "count": 7,
+            "share": 0.0722,
+            "previous_count": 7,
+            "previous_share": 0.056,
+            "share_change": 0.0162,
+            "significant": null,
+            "reason": "insufficient_sample"
+          },
+          {
+            "theme_id": "T4",
+            "name": "Brokerage Fees & Pricing",
+            "is_other": false,
+            "count": 9,
+            "share": 0.0928,
+            "previous_count": 14,
+            "previous_share": 0.112,
+            "share_change": -0.0192,
+            "significant": false,
+            "reason": null
+          },
+          {
+            "theme_id": "T5",
+            "name": "Onboarding & Support",
+            "is_other": false,
+            "count": 5,
+            "share": 0.0515,
+            "previous_count": 10,
+            "previous_share": 0.08,
+            "share_change": -0.0285,
+            "significant": false,
+            "reason": null
+          },
+          {
+            "theme_id": "OTHER",
+            "name": "Other",
+            "is_other": true,
+            "count": 56,
+            "share": 0.5773,
+            "previous_count": 67,
+            "previous_share": 0.536,
+            "share_change": 0.0413,
+            "significant": false,
+            "reason": null
+          }
+        ]
+      },
+      "thresholds": {
+        "min_week_sample": 30,
+        "min_theme_week_count": 10,
+        "significant_change_pts": 0.05
+      }
+    },
+    "featured": {
+      "best": [
+        {
+          "kind": "best",
+          "position": 1,
+          "selection_reason": "5★ positive review about Chart & Trading Tools; 622 people found it helpful",
+          "review": {
+            "review_id": "f23673386bfad9c8a77c2b3b8cd175b36c2c9eb6287ad56bd72cce19b5c14d55",
+            "source": "play_store",
+            "rating": 5,
+            "title": null,
+            "text": "Review f2367338: 5★ positive.",
+            "date": "2026-10-14T06:02:27Z",
+            "week_id": "2026-W42",
+            "app_version": "18.21.1",
+            "thumbs_up": 622,
+            "theme_id": "T1",
+            "theme_name": "Chart & Trading Tools",
+            "sentiment": "positive",
+            "pii_redacted": false
+          }
+        },
+        {
+          "kind": "best",
+          "position": 2,
+          "selection_reason": "5★ positive review about Other; 275 people found it helpful",
+          "review": {
+            "review_id": "164d67355a7a11cdf1c3e37fa2ab62b6b8b2e5b465555a437da5816aefd7a034",
+            "source": "play_store",
+            "rating": 5,
+            "title": null,
+            "text": "Review 164d6735: 5★ positive.",
+            "date": "2026-11-16T13:12:37Z",
+            "week_id": "2026-W47",
+            "app_version": "18.25.0",
+            "thumbs_up": 275,
+            "theme_id": "GENERIC",
+            "theme_name": "Other",
+            "sentiment": "positive",
+            "pii_redacted": false
+          }
+        },
+        {
+          "kind": "best",
+          "position": 3,
+          "selection_reason": "5★ positive review about Other; 195 people found it helpful",
+          "review": {
+            "review_id": "eb12230c8bd40ad8b5236822b50efd36d6f7e74256facdb709f7aa3a944bfe9b",
+            "source": "play_store",
+            "rating": 5,
+            "title": null,
+            "text": "Review eb12230c: 5★ positive.",
+            "date": "2026-10-03T07:56:46Z",
+            "week_id": "2026-W40",
+            "app_version": "18.19.2",
+            "thumbs_up": 195,
+            "theme_id": "OTHER",
+            "theme_name": "Other",
+            "sentiment": "positive",
+            "pii_redacted": false
+          }
+        },
+        {
+          "kind": "best",
+          "position": 4,
+          "selection_reason": "5★ positive review about Onboarding & Support; 52 people found it helpful",
+          "review": {
+            "review_id": "8218bfa44a8ca0a763749deba7c2c0ad84c04d552233e4d2fb8f4333b9b166ba",
+            "source": "play_store",
+            "rating": 5,
+            "title": null,
+            "text": "Review 8218bfa4: 5★ positive.",
+            "date": "2026-09-22T07:37:33Z",
+            "week_id": "2026-W39",
+            "app_version": "18.18.0",
+            "thumbs_up": 52,
+            "theme_id": "T5",
+            "theme_name": "Onboarding & Support",
+            "sentiment": "positive",
+            "pii_redacted": false
+          }
+        },
+        {
+          "kind": "best",
+          "position": 5,
+          "selection_reason": "5★ positive review about Chart & Trading Tools; 41 people found it helpful",
+          "review": {
+            "review_id": "c858b9eef8711373bd580f30315863a55d017d47f8981eb6e676e17a23fe5ee8",
+            "source": "play_store",
+            "rating": 5,
+            "title": null,
+            "text": "Review c858b9ee: 5★ positive.",
+            "date": "2026-10-14T17:53:25Z",
+            "week_id": "2026-W42",
+            "app_version": "18.21.1",
+            "thumbs_up": 41,
+            "theme_id": "T1",
+            "theme_name": "Chart & Trading Tools",
+            "sentiment": "positive",
+            "pii_redacted": false
+          }
+        }
+      ],
+      "worst": [
+        {
+          "kind": "worst",
+          "position": 1,
+          "selection_reason": "1★ negative review about Onboarding & Support; 374 people found it helpful",
+          "review": {
+            "review_id": "05e8d66e487a9e7e0f1f8583424f985b2a6a52e2d1504963d1c5df3ba241468f",
+            "source": "play_store",
+            "rating": 1,
+            "title": null,
+            "text": "Review 05e8d66e: 1★ negative.",
+            "date": "2026-09-21T12:06:35Z",
+            "week_id": "2026-W39",
+            "app_version": "18.17.3",
+            "thumbs_up": 374,
+            "theme_id": "T5",
+            "theme_name": "Onboarding & Support",
+            "sentiment": "negative",
+            "pii_redacted": false
+          }
+        },
+        {
+          "kind": "worst",
+          "position": 2,
+          "selection_reason": "1★ negative review about Withdrawals & Payments; 313 people found it helpful",
+          "review": {
+            "review_id": "595502e1b1d53b1a11a659dbff3c4be0b4bc8d646d7241b90268476753c68a75",
+            "source": "play_store",
+            "rating": 1,
+            "title": null,
+            "text": "Review 595502e1: 1★ negative.",
+            "date": "2026-11-07T09:18:49Z",
+            "week_id": "2026-W45",
+            "app_version": "18.22.1",
+            "thumbs_up": 313,
+            "theme_id": "T3",
+            "theme_name": "Withdrawals & Payments",
+            "sentiment": "negative",
+            "pii_redacted": false
+          }
+        },
+        {
+          "kind": "worst",
+          "position": 3,
+          "selection_reason": "1★ negative review about Withdrawals & Payments; 215 people found it helpful",
+          "review": {
+            "review_id": "7e23a47fa1219d65adabe952b816def9dc1b3d05c2c2aaecdc735e87c0324353",
+            "source": "play_store",
+            "rating": 1,
+            "title": null,
+            "text": "Review 7e23a47f: 1★ negative.",
+            "date": "2026-11-09T17:13:12Z",
+            "week_id": "2026-W46",
+            "app_version": "18.25.0",
+            "thumbs_up": 215,
+            "theme_id": "T3",
+            "theme_name": "Withdrawals & Payments",
+            "sentiment": "negative",
+            "pii_redacted": false
+          }
+        },
+        {
+          "kind": "worst",
+          "position": 4,
+          "selection_reason": "1★ negative review about Other; 161 people found it helpful",
+          "review": {
+            "review_id": "c22677a45e1326f76ec1e4a093d8c5c1532db8550da14baf5d1e473b2a584a78",
+            "source": "play_store",
+            "rating": 1,
+            "title": null,
+            "text": "Review c22677a4: 1★ negative.",
+            "date": "2026-09-16T14:35:02Z",
+            "week_id": "2026-W38",
+            "app_version": "18.17.3",
+            "thumbs_up": 161,
+            "theme_id": "OTHER",
+            "theme_name": "Other",
+            "sentiment": "negative",
+            "pii_redacted": false
+          }
+        },
+        {
+          "kind": "worst",
+          "position": 5,
+          "selection_reason": "1★ negative review about App Performance & Execution; 144 people found it helpful",
+          "review": {
+            "review_id": "d9a782d338c78f500980bd8534f8e255644e1703f318da19c9ab18598f73dc59",
+            "source": "play_store",
+            "rating": 1,
+            "title": null,
+            "text": "Review d9a782d3: 1★ negative.",
+            "date": "2026-10-30T09:17:14Z",
+            "week_id": "2026-W44",
+            "app_version": "18.21.1",
+            "thumbs_up": 144,
+            "theme_id": "T2",
+            "theme_name": "App Performance & Execution",
+            "sentiment": "negative",
+            "pii_redacted": false
+          }
+        }
+      ]
+    },
+    "actions": [
+      {
+        "position": 1,
+        "theme_id": "T2",
+        "owner_team": "Platform",
+        "title": "Add crash monitoring and optimise order engine.",
+        "description": "Stops missed trades and freezes.",
+        "evidence": {
+          "theme_id": "T2",
+          "theme_name": "App Performance & Execution",
+          "count": 184,
+          "share": 0.1604,
+          "neg_share": 0.9891,
+          "avg_rating": 1.73,
+          "quote": {
+            "text": "Quote for T2.",
+            "rating": 1
+          },
+          "example_review_ids": [
+            "e7b771973ca0349609f1a929def917303d14353a617357ad2ed720f7e846f3f8",
+            "d9a782d338c78f500980bd8534f8e255644e1703f318da19c9ab18598f73dc59",
+            "781c052fccb68809d6d7a9a6004599d2a9db5b40e663bca0db26f8fc09b1ad1e"
+          ]
+        }
+      },
+      {
+        "position": 2,
+        "theme_id": "T5",
+        "owner_team": "Onboarding",
+        "title": "Implement instant PAN verification and 2‑hour support SLA.",
+        "description": "Reduces onboarding delay and improves response.",
+        "evidence": {
+          "theme_id": "T5",
+          "theme_name": "Onboarding & Support",
+          "count": 128,
+          "share": 0.1116,
+          "neg_share": 0.9531,
+          "avg_rating": 1.46,
+          "quote": {
+            "text": "Quote for T5.",
+            "rating": 1
+          },
+          "example_review_ids": [
+            "05e8d66e487a9e7e0f1f8583424f985b2a6a52e2d1504963d1c5df3ba241468f",
+            "ccee460109e806cbd349d8a4a2e96e97b2088fbc777f041cf974f221a1bf15fe",
+            "72156ccb49046303fb16c8fc937b5343d2b758d31aeef6d7b571390bc2a52cf2"
+          ]
+        }
+      },
+      {
+        "position": 3,
+        "theme_id": "T4",
+        "owner_team": "Pricing",
+        "title": "Show clear fee breakdown and add low‑cost trader tier.",
+        "description": "Clarifies costs and boosts competitiveness.",
+        "evidence": {
+          "theme_id": "T4",
+          "theme_name": "Brokerage Fees & Pricing",
+          "count": 98,
+          "share": 0.0854,
+          "neg_share": 0.9082,
+          "avg_rating": 2.28,
+          "quote": {
+            "text": "Quote for T4.",
+            "rating": 3
+          },
+          "example_review_ids": [
+            "da0e4c17e0c06e3ee6323d27b3405f70e083bd01bb0560e187f9cd7e6a6164d1",
+            "aac0b44e845013e978ca78fc61b1b38ad4fc231c59b7dbfef6af692d78cfd6d3",
+            "258015da4ec54699c1ec4b3ffb00f5e6c33dc129d71ae1f55db7ea185ea92a26"
+          ]
+        }
+      }
+    ],
+    "report": {
+      "run_week": "2026-W48",
+      "note": {
+        "title": "Groww — Weekly Review Pulse (Week of 23 Nov 2026)",
+        "period": "Period: 14 Sep – 22 Nov 2026 · 1,147 reviews analysed · Avg ★2.9 · All 9,283 ratings: ★4.4",
+        "summary_line": "Overall health is weak: 1,147 reviews, average rating 2.9, and three major negative themes dominate.",
+        "word_count": 214,
+        "created_at": "2026-12-01T18:50:47.403759Z",
+        "themes": [
+          "App Performance & Execution",
+          "Onboarding & Support",
+          "Brokerage Fees & Pricing"
+        ]
+      },
+      "doc": {
+        "status": "generated",
+        "url": "https://docs.google.com/document/d/18pmWiO6EMap7R5dQgxE_RsIlSFRUiu4WsbzyUPGTTk0/edit",
+        "appended_at": "2026-12-01T20:45:03.642946Z"
+      }
+    }
+  },
+  "meta": {
+    "request_id": "7cca5adcc3f545e3b1840bf89c90c911",
+    "generated_at": "2026-12-02T20:39:06.534074Z",
+    "timezone": "Asia/Kolkata",
+    "api_version": "v1",
+    "run_week": "2026-W48"
+  }
+}

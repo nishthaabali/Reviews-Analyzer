@@ -1,0 +1,187 @@
+{
+  "data": [
+    {
+      "theme_id": "T2",
+      "name": "App Performance & Execution",
+      "is_other": false,
+      "summary": "Issues with app lag, freezes, crashes, slow loading and incorrect order handling causing missed trades.",
+      "includes": [
+        "crashes",
+        "lag",
+        "freezes",
+        "wrong order execution"
+      ],
+      "excludes": [
+        "chart tool requests",
+        "withdrawal delays",
+        "brokerage fees",
+        "onboarding",
+        "support"
+      ],
+      "keywords": [
+        "crash",
+        "lag",
+        "freeze",
+        "order execution",
+        "performance",
+        "bug"
+      ],
+      "count": 184,
+      "share": 0.1604,
+      "avg_rating": 1.73,
+      "neg_share": 0.9891,
+      "note_rank": 1,
+      "availability": {}
+    },
+    {
+      "theme_id": "T5",
+      "name": "Onboarding & Support",
+      "is_other": false,
+      "summary": "Frustrations with mandatory KYC onboarding steps and unresponsive or poor customer support experiences.",
+      "includes": [
+        "KYC verification delays",
+        "account creation hurdles",
+        "slow or no support replies"
+      ],
+      "excludes": [
+        "app performance",
+        "withdrawals",
+        "pricing",
+        "chart tools"
+      ],
+      "keywords": [
+        "KYC",
+        "onboarding",
+        "verification",
+        "support",
+        "customer service",
+        "account creation"
+      ],
+      "count": 128,
+      "share": 0.1116,
+      "avg_rating": 1.46,
+      "neg_share": 0.9531,
+      "note_rank": 2,
+      "availability": {}
+    },
+    {
+      "theme_id": "T4",
+      "name": "Brokerage Fees & Pricing",
+      "is_other": false,
+      "summary": "Complaints about high brokerage charges, unclear fee structures and expensive trade costs compared to competitors.",
+      "includes": [
+        "high brokerage",
+        "hidden fees",
+        "pricing complaints"
+      ],
+      "excludes": [
+        "app performance",
+        "withdrawals",
+        "chart tools",
+        "onboarding",
+        "support"
+      ],
+      "keywords": [
+        "brokerage",
+        "fees",
+        "pricing",
+        "charges",
+        "cost",
+        "compare"
+      ],
+      "count": 98,
+      "share": 0.0854,
+      "avg_rating": 2.28,
+      "neg_share": 0.9082,
+      "note_rank": 3,
+      "availability": {}
+    },
+    {
+      "theme_id": "T1",
+      "name": "Chart & Trading Tools",
+      "is_other": false,
+      "summary": "Requests for richer charting features, saved layouts, profit/stop‑loss sliders and additional technical indicators.",
+      "includes": [
+        "indicator additions",
+        "layout saving",
+        "P/L tools"
+      ],
+      "excludes": [
+        "app crashes",
+        "order execution bugs",
+        "pricing",
+        "onboarding",
+        "support"
+      ],
+      "keywords": [
+        "chart",
+        "indicators",
+        "tools",
+        "profit",
+        "stop‑loss",
+        "layout",
+        "trading view"
+      ],
+      "count": 96,
+      "share": 0.0837,
+      "avg_rating": 3.28,
+      "neg_share": 0.4375,
+      "note_rank": null,
+      "availability": {}
+    },
+    {
+      "theme_id": "T3",
+      "name": "Withdrawals & Payments",
+      "is_other": false,
+      "summary": "Delays, failures and missing funds when withdrawing to bank accounts, including unresponsive support for payment issues.",
+      "includes": [
+        "withdrawal delays",
+        "failed transfers",
+        "missing money"
+      ],
+      "excludes": [
+        "app performance",
+        "chart tools",
+        "pricing",
+        "onboarding",
+        "unrelated support"
+      ],
+      "keywords": [
+        "withdrawal",
+        "payment",
+        "bank transfer",
+        "delay",
+        "failed",
+        "funds"
+      ],
+      "count": 67,
+      "share": 0.0584,
+      "avg_rating": 1.52,
+      "neg_share": 1.0,
+      "note_rank": null,
+      "availability": {}
+    },
+    {
+      "theme_id": "OTHER",
+      "name": "Other",
+      "is_other": true,
+      "summary": "Specific issues no theme covers (OTHER) and general praise or anger with no topic (GENERIC).",
+      "includes": [],
+      "excludes": [],
+      "keywords": [],
+      "count": 574,
+      "share": 0.5004,
+      "avg_rating": 3.81,
+      "neg_share": 0.2857,
+      "note_rank": null,
+      "availability": {}
+    }
+  ],
+  "meta": {
+    "request_id": "f5ee8305ad764fb1b4767dc083b84a2a",
+    "generated_at": "2026-12-02T20:39:06.555780Z",
+    "timezone": "Asia/Kolkata",
+    "api_version": "v1",
+    "run_week": "2026-W48"
+  }
+}

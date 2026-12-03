@@ -1,0 +1,180 @@
+{
+  "data": {
+    "run_week": "2026-W48",
+    "filter": {
+      "themes": [
+        "T2"
+      ]
+    },
+    "denominator": "processed_reviews",
+    "processed": 184,
+    "rated_count": 184,
+    "avg_rating": 1.73,
+    "collected": null,
+    "excluded": null,
+    "collected_avg_rating": null,
+    "rating_distribution": {
+      "1": 125,
+      "2": 18,
+      "3": 17,
+      "4": 13,
+      "5": 11
+    },
+    "sentiment_distribution": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 182
+    },
+    "theme_distribution": [
+      {
+        "theme_id": "T2",
+        "name": "App Performance & Execution",
+        "count": 184,
+        "share": 1.0,
+        "is_other": false,
+        "note_rank": 1
+      },
+      {
+        "theme_id": "T1",
+        "name": "Chart & Trading Tools",
+        "count": 0,
+        "share": 0.0,
+        "is_other": false,
+        "note_rank": null
+      },
+      {
+        "theme_id": "T3",
+        "name": "Withdrawals & Payments",
+        "count": 0,
+        "share": 0.0,
+        "is_other": false,
+        "note_rank": null
+      },
+      {
+        "theme_id": "T4",
+        "name": "Brokerage Fees & Pricing",
+        "count": 0,
+        "share": 0.0,
+        "is_other": false,
+        "note_rank": 3
+      },
+      {
+        "theme_id": "T5",
+        "name": "Onboarding & Support",
+        "count": 0,
+        "share": 0.0,
+        "is_other": false,
+        "note_rank": 2
+      },
+      {
+        "theme_id": "OTHER",
+        "name": "Other",
+        "count": 0,
+        "share": 0.0,
+        "is_other": true,
+        "note_rank": null
+      }
+    ],
+    "other_breakdown": {
+      "OTHER": 0,
+      "GENERIC": 0
+    },
+    "weekly_volume": [
+      {
+        "week_id": "2026-W38",
+        "start_date": "2026-09-14",
+        "end_date": "2026-09-20",
+        "processed": 26,
+        "collected": null,
+        "excluded": null
+      },
+      {
+        "week_id": "2026-W39",
+        "start_date": "2026-09-21",
+        "end_date": "2026-09-27",
+        "processed": 28,
+        "collected": null,
+        "excluded": null
+      },
+      {
+        "week_id": "2026-W40",
+        "start_date": "2026-09-28",
+        "end_date": "2026-10-04",
+        "processed": 9,
+        "collected": null,
+        "excluded": null
+      },
+      {
+        "week_id": "2026-W41",
+        "start_date": "2026-10-05",
+        "end_date": "2026-10-11",
+        "processed": 23,
+        "collected": null,
+        "excluded": null
+      },
+      {
+        "week_id": "2026-W42",
+        "start_date": "2026-10-12",
+        "end_date": "2026-10-18",
+        "processed": 16,
+        "collected": null,
+        "excluded": null
+      },
+      {
+        "week_id": "2026-W43",
+        "start_date": "2026-10-19",
+        "end_date": "2026-10-25",
+        "processed": 15,
+        "collected": null,
+        "excluded": null
+      },
+      {
+        "week_id": "2026-W44",
+        "start_date": "2026-10-26",
+        "end_date": "2026-11-01",
+        "processed": 27,
+        "collected": null,
+        "excluded": null
+      },
+      {
+        "week_id": "2026-W45",
+        "start_date": "2026-11-02",
+        "end_date": "2026-11-08",
+        "processed": 12,
+        "collected": null,
+        "excluded": null
+      },
+      {
+        "week_id": "2026-W46",
+        "start_date": "2026-11-09",
+        "end_date": "2026-11-15",
+        "processed": 16,
+        "collected": null,
+        "excluded": null
+      },
+      {
+        "week_id": "2026-W47",
+        "start_date": "2026-11-16",
+        "end_date": "2026-11-22",
+        "processed": 12,
+        "collected": null,
+        "excluded": null
+      }
+    ],
+    "exclusion_reasons": null,
+    "availability": {
+      "collected": "not_applicable_to_filter",
+      "excluded": "not_applicable_to_filter",
+      "collected_avg_rating": "not_applicable_to_filter",
+      "weekly_volume.collected": "not_applicable_to_filter",
+      "exclusion_reasons": "not_applicable_to_filter"
+    }
+  },
+  "meta": {
+    "request_id": "9b5d108ba9614b78be4e360128332da7",
+    "generated_at": "2026-12-02T20:39:06.672465Z",
+    "timezone": "Asia/Kolkata",
+    "api_version": "v1",
+    "run_week": "2026-W48"
+  }
+}

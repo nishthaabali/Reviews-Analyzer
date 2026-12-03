@@ -1,0 +1,33 @@
+{
+  "data": {
+    "latest": {
+      "run_week": "2026-W48",
+      "finalized_at": "2026-12-02T11:01:45.893745Z"
+    },
+    "current": {
+      "run_week": "2026-W49",
+      "state": "scheduled",
+      "stage": null,
+      "progress": null,
+      "started_at": null,
+      "updated_at": null,
+      "resumes_at": null
+    },
+    "schedule": {
+      "weekday": "monday",
+      "time": "09:00",
+      "timezone": "Asia/Kolkata",
+      "retry_every_hours": 3,
+      "retry_for_days": 3,
+      "next_run_at": "2026-12-02T21:30:00Z",
+      "next_run_week": "2026-W49"
+    }
+  },
+  "meta": {
+    "request_id": "29f7bd66ca804e38a0ce6aff83840c0f",
+    "generated_at": "2026-12-02T20:39:06.415678Z",
+    "timezone": "Asia/Kolkata",
+    "api_version": "v1",
+    "run_week": "2026-W49"
+  }
+}

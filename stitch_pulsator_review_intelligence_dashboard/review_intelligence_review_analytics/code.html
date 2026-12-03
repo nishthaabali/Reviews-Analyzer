@@ -1,0 +1,488 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Review Intelligence — Review Analytics</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#ADC6FF',
+        'on-primary': '#002E6A',
+        'primary-container': '#4D8EFF',
+        'on-primary-container': '#001C46',
+        'secondary': '#B1C6F9',
+        'on-secondary': '#182F59',
+        'secondary-container': '#304671',
+        'on-secondary-container': '#9FB5E7',
+        'tertiary': '#FFB786',
+        'on-tertiary': '#502400',
+        'tertiary-container': '#DF7412',
+        'on-tertiary-container': '#351600',
+        'error': '#FFB4AB',
+        'on-error': '#690005',
+        'error-container': '#93000A',
+        'on-error-container': '#FFDAD6',
+        'positive': '#34D399',
+        'on-positive': '#022C22',
+        'positive-container': '#064E3B',
+        'on-positive-container': '#A7F3D0',
+        'neutral-sentiment': '#FBBF24',
+        'on-neutral-sentiment': '#451A03',
+        'neutral-sentiment-container': '#78350F',
+        'on-neutral-sentiment-container': '#FDE68A',
+        'negative': '#FB7185',
+        'on-negative': '#4C0519',
+        'negative-container': '#881337',
+        'on-negative-container': '#FECDD3',
+        'background': '#10131A',
+        'on-background': '#E1E2EC',
+        'surface': '#10131A',
+        'surface-dim': '#10131A',
+        'surface-bright': '#363941',
+        'surface-container-lowest': '#0B0E15',
+        'surface-container-low': '#191B23',
+        'surface-container': '#1D2027',
+        'surface-container-high': '#272A31',
+        'surface-container-highest': '#32353C',
+        'on-surface': '#E1E2EC',
+        'surface-variant': '#424754',
+        'on-surface-variant': '#C2C6D6',
+        'outline': '#8C909F',
+        'outline-variant': '#424754',
+        'inverse-surface': '#E1E2EC',
+        'inverse-on-surface': '#2E3038',
+        'inverse-primary': '#005AC2',
+        'shadow': '#000000',
+        'scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Mulish"', 'sans-serif'],
+        'headline': ['"Mulish"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-sm': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-sm': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['13px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Mulish:wght@600;700&amp;family=Spline+Sans+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased">
+  <div class="min-h-[1024px] flex bg-surface" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Left Sidebar Navigation -->
+    <aside class="w-60 shrink-0 min-h-[1024px] bg-surface-container-lowest border-r border-outline-variant flex flex-col justify-between" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <div class="p-gutter-lg flex flex-col gap-gutter-xl">
+        <a href="../overview/Overview.html" class="flex items-center gap-gutter-md px-gutter-sm py-gutter-xs rounded hover:bg-surface-container-low transition-colors duration-state-change">
+          <div class="w-8 h-8 rounded bg-primary-container text-on-primary-container flex items-center justify-center shrink-0">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 12h4l3-7 4 14 3-7h4"></path>
+            </svg>
+          </div>
+          <span data-design-text-token="headline-sm" class="font-headline text-headline-sm text-on-surface leading-tight">Review Intelligence</span>
+        </a>
+
+        <nav aria-label="Primary" class="flex flex-col gap-gutter-xs">
+          <a href="../overview/Overview.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface border border-transparent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Overview</span>
+          </a>
+          <a href="../themes-insights/ThemesInsights.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface border border-transparent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">category</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Themes &amp; Insights</span>
+          </a>
+          <a href="../review-analytics/ReviewAnalytics.html" aria-current="page" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded bg-surface-container-high text-primary border border-outline-variant">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">bar_chart</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Review Analytics</span>
+          </a>
+          <a href="../weekly-trends/WeeklyTrends.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface border border-transparent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">timeline</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Weekly Trends</span>
+          </a>
+          <a href="../reports-exports/ReportsExports.html" class="flex items-center gap-gutter-md px-gutter-md py-gutter-sm rounded text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface border border-transparent transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">description</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Reports &amp; Exports</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-lg border-t border-outline-variant">
+        <div class="bg-surface-container-low border border-outline-variant rounded p-gutter-md flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Illustrative Dataset</span>
+          <span data-design-text-token="body-sm" class="font-body text-body-sm text-outline">Sample metrics &amp; quotes for FinFlow (Play Store).</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Column -->
+    <div class="flex-1 min-w-0 flex flex-col min-h-[1024px]" data-stitch-vh="min-h-[1024px]===min-h-screen">
+      <header class="h-16 bg-surface-container-lowest border-b border-outline-variant px-gutter-xl flex items-center justify-between gap-gutter-lg shrink-0">
+        <div class="flex items-center gap-gutter-lg min-w-0">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-8 h-8 rounded bg-secondary-container text-on-secondary-container border border-outline-variant flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">account_balance_wallet</span>
+            </div>
+            <div class="flex flex-col">
+              <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface leading-tight">FinFlow</span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-outline">Google Play Store · com.finflow.app</span>
+            </div>
+          </div>
+
+          <div class="h-5 w-px bg-outline-variant" aria-hidden="true"></div>
+
+          <div class="inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-xs rounded bg-surface-container border border-outline-variant">
+            <span class="material-symbols-outlined text-[16px] text-primary" aria-hidden="true">date_range</span>
+            <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface-variant">12-Week Window:</span>
+            <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-on-surface tabular-nums">Sep 9 – Dec 1, 2026</span>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-gutter-lg shrink-0">
+          <span data-design-text-token="mono-sm" class="font-mono text-mono-sm text-outline tabular-nums">Updated Dec 2, 2026 · 00:10</span>
+          <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-gutter-sm rounded bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change ease-state-change cursor-pointer">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">refresh</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Run Analysis</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-xl flex flex-col gap-gutter-xl max-w-[1440px] w-full">
+        <!-- Header & Filters -->
+        <div class="flex flex-wrap items-end justify-between gap-gutter-lg">
+          <div>
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Review Analytics</h1>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant mt-gutter-xs">
+              Explore star ratings, sentiment mix, normalisation funnel, and underlying customer reviews.
+            </p>
+          </div>
+
+          <div class="flex items-center gap-gutter-md">
+            <select id="filter-week" aria-label="Filter by week" class="bg-surface-container-low border border-outline-variant rounded px-gutter-md py-gutter-sm text-body-md font-body text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+              <option value="all">All 12 Weeks</option>
+              <option value="W12">W12 · Nov 25 – Dec 1</option>
+              <option value="W11">W11 · Nov 18 – Nov 24</option>
+              <option value="W10">W10 · Nov 11 – Nov 17</option>
+              <option value="W5">W5 · Oct 7 – Oct 13</option>
+            </select>
+            <select id="filter-rating" aria-label="Filter by star rating" class="bg-surface-container-low border border-outline-variant rounded px-gutter-md py-gutter-sm text-body-md font-body text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+              <option value="all">All Ratings (1–5 ★)</option>
+              <option value="5">5 ★ Only</option>
+              <option value="4">4 ★ Only</option>
+              <option value="3">3 ★ Only</option>
+              <option value="2">2 ★ Only</option>
+              <option value="1">1 ★ Only</option>
+            </select>
+            <select id="filter-theme" aria-label="Filter by theme" class="bg-surface-container-low border border-outline-variant rounded px-gutter-md py-gutter-sm text-body-md font-body text-on-surface focus:border-primary focus:ring-1 focus:ring-primary">
+              <option value="all">All Themes</option>
+              <option value="Payment Failures">Payment Failures</option>
+              <option value="Login Issues">Login Issues</option>
+              <option value="App Performance">App Performance</option>
+              <option value="Customer Support">Customer Support</option>
+              <option value="Feature Requests">Feature Requests</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Top Charts Row (Star Rating Distribution + Sentiment & Processed vs Excluded) -->
+        <div class="grid grid-cols-12 gap-gutter-xl items-stretch">
+          <!-- Star Rating Distribution (1-5 Stars) -->
+          <section class="col-span-5 bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+            <header class="flex items-start justify-between gap-gutter-md">
+              <div>
+                <h2 class="font-headline text-headline-md text-on-surface">Star Rating Distribution</h2>
+                <p class="font-body text-body-sm text-on-surface-variant">Processed reviews only (n = 10,850)</p>
+              </div>
+              <div class="text-right">
+                <span class="font-headline text-headline-lg text-on-surface tabular-nums">3.8</span>
+                <span class="font-body text-body-sm text-outline">/ 5.0 avg</span>
+              </div>
+            </header>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <button type="button" data-star-pick="5" class="grid grid-cols-12 items-center gap-gutter-sm text-left hover:bg-surface-container rounded p-gutter-xs transition-colors cursor-pointer">
+                <span class="col-span-2 font-mono text-mono-sm text-on-surface tabular-nums">5 ★</span>
+                <div class="col-span-7 h-3 bg-surface-container-highest rounded-full overflow-hidden">
+                  <div class="bg-positive h-full rounded-full" style="width: 48%;"></div>
+                </div>
+                <span class="col-span-3 text-right font-mono text-mono-sm text-on-surface-variant tabular-nums">5,208 (48%)</span>
+              </button>
+              <button type="button" data-star-pick="4" class="grid grid-cols-12 items-center gap-gutter-sm text-left hover:bg-surface-container rounded p-gutter-xs transition-colors cursor-pointer">
+                <span class="col-span-2 font-mono text-mono-sm text-on-surface tabular-nums">4 ★</span>
+                <div class="col-span-7 h-3 bg-surface-container-highest rounded-full overflow-hidden">
+                  <div class="bg-positive h-full rounded-full" style="width: 19%;"></div>
+                </div>
+                <span class="col-span-3 text-right font-mono text-mono-sm text-on-surface-variant tabular-nums">2,061 (19%)</span>
+              </button>
+              <button type="button" data-star-pick="3" class="grid grid-cols-12 items-center gap-gutter-sm text-left hover:bg-surface-container rounded p-gutter-xs transition-colors cursor-pointer">
+                <span class="col-span-2 font-mono text-mono-sm text-on-surface tabular-nums">3 ★</span>
+                <div class="col-span-7 h-3 bg-surface-container-highest rounded-full overflow-hidden">
+                  <div class="bg-neutral-sentiment h-full rounded-full" style="width: 11%;"></div>
+                </div>
+                <span class="col-span-3 text-right font-mono text-mono-sm text-on-surface-variant tabular-nums">1,194 (11%)</span>
+              </button>
+              <button type="button" data-star-pick="2" class="grid grid-cols-12 items-center gap-gutter-sm text-left hover:bg-surface-container rounded p-gutter-xs transition-colors cursor-pointer">
+                <span class="col-span-2 font-mono text-mono-sm text-on-surface tabular-nums">2 ★</span>
+                <div class="col-span-7 h-3 bg-surface-container-highest rounded-full overflow-hidden">
+                  <div class="bg-negative h-full rounded-full" style="width: 9%;"></div>
+                </div>
+                <span class="col-span-3 text-right font-mono text-mono-sm text-on-surface-variant tabular-nums">977 (9%)</span>
+              </button>
+              <button type="button" data-star-pick="1" class="grid grid-cols-12 items-center gap-gutter-sm text-left hover:bg-surface-container rounded p-gutter-xs transition-colors cursor-pointer">
+                <span class="col-span-2 font-mono text-mono-sm text-on-surface tabular-nums">1 ★</span>
+                <div class="col-span-7 h-3 bg-surface-container-highest rounded-full overflow-hidden">
+                  <div class="bg-negative h-full rounded-full" style="width: 13%;"></div>
+                </div>
+                <span class="col-span-3 text-right font-mono text-mono-sm text-on-surface-variant tabular-nums">1,410 (13%)</span>
+              </button>
+            </div>
+            <p class="font-body text-body-sm text-outline">Click any rating row to filter the review table below.</p>
+          </section>
+
+          <!-- Sentiment Distribution & Processed vs Excluded -->
+          <section class="col-span-7 grid grid-cols-2 gap-gutter-lg items-stretch">
+            <!-- Sentiment -->
+            <div class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div>
+                <h2 class="font-headline text-headline-md text-on-surface">Sentiment Distribution</h2>
+                <p class="font-body text-body-sm text-on-surface-variant">Processed reviews (10,850)</p>
+              </div>
+              <div class="flex items-center gap-gutter-lg">
+                <svg viewBox="0 0 120 120" class="w-28 h-28 shrink-0" role="img" aria-label="Sentiment donut chart">
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#32353C" stroke-width="14"></circle>
+                  <!-- Positive 67% = 193.6 of 289 -->
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#34D399" stroke-width="14" stroke-dasharray="193.6 289" transform="rotate(-90 60 60)"></circle>
+                  <!-- Neutral 11% = 31.8 -->
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#FBBF24" stroke-width="14" stroke-dasharray="31.8 289" stroke-dashoffset="-193.6" transform="rotate(-90 60 60)"></circle>
+                  <!-- Negative 22% = 63.6 -->
+                  <circle cx="60" cy="60" r="46" fill="none" stroke="#FB7185" stroke-width="14" stroke-dasharray="63.6 289" stroke-dashoffset="-225.4" transform="rotate(-90 60 60)"></circle>
+                  <text x="60" y="64" fill="#E1E2EC" font-family="Mulish" font-size="16" font-weight="700" text-anchor="middle">67%</text>
+                </svg>
+                <div class="flex flex-col gap-gutter-sm flex-1">
+                  <div class="flex items-center justify-between font-mono text-mono-sm tabular-nums">
+                    <span class="text-positive">Positive</span>
+                    <span class="text-on-surface">7,269</span>
+                  </div>
+                  <div class="flex items-center justify-between font-mono text-mono-sm tabular-nums">
+                    <span class="text-neutral-sentiment">Neutral</span>
+                    <span class="text-on-surface">1,194</span>
+                  </div>
+                  <div class="flex items-center justify-between font-mono text-mono-sm tabular-nums">
+                    <span class="text-negative">Negative</span>
+                    <span class="text-on-surface">2,387</span>
+                  </div>
+                </div>
+              </div>
+              <p class="font-body text-body-sm text-outline">Positive sentiment up +4.2 pts vs. prior 12-week window.</p>
+            </div>
+
+            <!-- Processed vs Excluded -->
+            <div class="bg-surface-container-low border border-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+              <div>
+                <h2 class="font-headline text-headline-md text-on-surface">Normalisation Funnel</h2>
+                <p class="font-body text-body-sm text-on-surface-variant">Collected vs. processed reviews</p>
+              </div>
+              <div class="flex flex-col gap-gutter-md">
+                <div>
+                  <div class="flex justify-between font-mono text-mono-sm mb-gutter-xs tabular-nums">
+                    <span class="text-on-surface">Collected</span>
+                    <span class="text-on-surface">12,500 (100%)</span>
+                  </div>
+                  <div class="w-full h-3 bg-surface-container-highest rounded-full overflow-hidden">
+                    <div class="bg-secondary h-full w-full"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between font-mono text-mono-sm mb-gutter-xs tabular-nums">
+                    <span class="text-positive">Processed</span>
+                    <span class="text-on-surface">10,850 (86.8%)</span>
+                  </div>
+                  <div class="w-full h-3 bg-surface-container-highest rounded-full overflow-hidden">
+                    <div class="bg-positive h-full" style="width: 86.8%;"></div>
+                  </div>
+                </div>
+                <div>
+                  <div class="flex justify-between font-mono text-mono-sm mb-gutter-xs tabular-nums">
+                    <span class="text-outline">Excluded</span>
+                    <span class="text-on-surface-variant">1,650 (13.2%)</span>
+                  </div>
+                  <div class="w-full h-3 bg-surface-container-highest rounded-full overflow-hidden">
+                    <div class="bg-outline h-full" style="width: 13.2%;"></div>
+                  </div>
+                </div>
+              </div>
+              <p class="font-body text-body-sm text-outline">Excluded: 890 empty/emoji-only, 510 spam, 250 unsupported locale.</p>
+            </div>
+          </section>
+        </div>
+
+        <!-- Underlying Reviews Table -->
+        <section aria-labelledby="reviews-table-heading" class="bg-surface-container-low border border-outline-variant rounded-lg overflow-hidden">
+          <header class="p-gutter-lg border-b border-outline-variant flex items-center justify-between gap-gutter-md">
+            <div>
+              <h2 id="reviews-table-heading" class="font-headline text-headline-md text-on-surface">Filtered Processed Reviews</h2>
+              <p id="review-count-label" class="font-body text-body-sm text-on-surface-variant">Showing 6 illustrative verbatim reviews matching current filters</p>
+            </div>
+            <button id="reset-filters-btn" type="button" class="px-gutter-md py-gutter-xs rounded bg-surface-container-high border border-outline-variant text-label-md font-label text-on-surface hover:bg-surface-container-highest cursor-pointer">
+              Reset Filters
+            </button>
+          </header>
+
+          <div class="w-full overflow-x-auto">
+            <table class="w-full text-left border-collapse">
+              <thead class="bg-surface-container-high border-b border-outline-variant">
+                <tr>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant">Date &amp; Week</th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant">Rating</th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant">Theme</th>
+                  <th scope="col" class="px-gutter-lg py-gutter-md font-label text-label-md text-on-surface-variant">Verbatim Customer Quote</th>
+                </tr>
+              </thead>
+              <tbody id="reviews-tbody" class="divide-y divide-outline-variant">
+                <tr data-week="W12" data-rating="1" data-theme="Payment Failures" class="hover:bg-surface-container transition-colors">
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap font-mono text-mono-sm text-on-surface-variant tabular-nums">Nov 27, 2026 · W12</td>
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap font-mono text-mono-sm text-negative tabular-nums">1.0 ★</td>
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap"><span class="px-gutter-sm py-gutter-xs rounded-full bg-negative-container text-on-negative-container text-label-sm font-label">Payment Failures</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">&#34;Three times this week my rent transfer timed out at the UPI confirmation screen while the amount was still debited. Had to wait 48 hours for auto-reversal.&#34;</td>
+                </tr>
+                <tr data-week="W12" data-rating="5" data-theme="Feature Requests" class="hover:bg-surface-container transition-colors">
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap font-mono text-mono-sm text-on-surface-variant tabular-nums">Nov 28, 2026 · W12</td>
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap font-mono text-mono-sm text-positive tabular-nums">5.0 ★</td>
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap"><span class="px-gutter-sm py-gutter-xs rounded-full bg-positive-container text-on-positive-container text-label-sm font-label">Feature Requests</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">&#34;Cleanest budgeting breakdown I have used on Android. The instant category tagging saves me twenty minutes every Sunday night, and I would love a recurring bill split option next.&#34;</td>
+                </tr>
+                <tr data-week="W11" data-rating="1" data-theme="Login Issues" class="hover:bg-surface-container transition-colors">
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap font-mono text-mono-sm text-on-surface-variant tabular-nums">Nov 22, 2026 · W11</td>
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap font-mono text-mono-sm text-negative tabular-nums">1.0 ★</td>
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap"><span class="px-gutter-sm py-gutter-xs rounded-full bg-negative-container text-on-negative-container text-label-sm font-label">Login Issues</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">&#34;Fingerprint unlock keeps failing after every app restart and the SMS OTP takes 5 minutes to arrive, by which time the session has already expired.&#34;</td>
+                </tr>
+                <tr data-week="W11" data-rating="5" data-theme="App Performance" class="hover:bg-surface-container transition-colors">
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap font-mono text-mono-sm text-on-surface-variant tabular-nums">Nov 19, 2026 · W11</td>
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap font-mono text-mono-sm text-positive tabular-nums">5.0 ★</td>
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap"><span class="px-gutter-sm py-gutter-xs rounded-full bg-positive-container text-on-positive-container text-label-sm font-label">App Performance</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">&#34;Since the October update the app opens right away on my Pixel 8 and syncing two bank accounts takes under three seconds.&#34;</td>
+                </tr>
+                <tr data-week="W12" data-rating="1" data-theme="Customer Support" class="hover:bg-surface-container transition-colors">
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap font-mono text-mono-sm text-on-surface-variant tabular-nums">Nov 25, 2026 · W12</td>
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap font-mono text-mono-sm text-negative tabular-nums">1.0 ★</td>
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap"><span class="px-gutter-sm py-gutter-xs rounded-full bg-negative-container text-on-negative-container text-label-sm font-label">Customer Support</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">&#34;Stuck in an automated chat loop for 20 minutes before getting a ticket number, and still waiting three days for a reply.&#34;</td>
+                </tr>
+                <tr data-week="W10" data-rating="3" data-theme="Feature Requests" class="hover:bg-surface-container transition-colors">
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap font-mono text-mono-sm text-on-surface-variant tabular-nums">Nov 14, 2026 · W10</td>
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap font-mono text-mono-sm text-neutral-sentiment tabular-nums">3.0 ★</td>
+                  <td class="px-gutter-lg py-gutter-md whitespace-nowrap"><span class="px-gutter-sm py-gutter-xs rounded-full bg-neutral-sentiment-container text-on-neutral-sentiment-container text-label-sm font-label">Feature Requests</span></td>
+                  <td class="px-gutter-lg py-gutter-md font-body text-body-md text-on-surface">&#34;Great daily tracker, though I still have to export transactions manually each month instead of scheduling a CSV to my email.&#34;</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      const weekSel = document.getElementById('filter-week');
+      const ratingSel = document.getElementById('filter-rating');
+      const themeSel = document.getElementById('filter-theme');
+      const resetBtn = document.getElementById('reset-filters-btn');
+      const countLabel = document.getElementById('review-count-label');
+      const rows = Array.from(document.querySelectorAll('#reviews-tbody tr'));
+
+      function applyFilters() {
+        const w = weekSel.value;
+        const r = ratingSel.value;
+        const t = themeSel.value;
+        let visible = 0;
+        rows.forEach(function (row) {
+          const matchW = w === 'all' || row.getAttribute('data-week') === w;
+          const matchR = r === 'all' || row.getAttribute('data-rating') === r;
+          const matchT = t === 'all' || row.getAttribute('data-theme') === t;
+          const show = matchW && matchR && matchT;
+          row.classList.toggle('hidden', !show);
+          if (show) visible++;
+        });
+        countLabel.textContent = visible === 0
+          ? 'No illustrative reviews match the selected filters'
+          : 'Showing ' + visible + ' illustrative verbatim review' + (visible === 1 ? '' : 's') + ' matching current filters';
+      }
+
+      [weekSel, ratingSel, themeSel].forEach(function (el) {
+        if (el) el.addEventListener('change', applyFilters);
+      });
+
+      document.querySelectorAll('[data-star-pick]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          ratingSel.value = btn.getAttribute('data-star-pick');
+          applyFilters();
+        });
+      });
+
+      if (resetBtn) {
+        resetBtn.addEventListener('click', function () {
+          weekSel.value = 'all';
+          ratingSel.value = 'all';
+          themeSel.value = 'all';
+          applyFilters();
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

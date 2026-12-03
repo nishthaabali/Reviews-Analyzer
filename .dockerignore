@@ -1,0 +1,19 @@
+# Keep secrets, review text and local tooling out of the image (deployment-plan.md §3.5).
+.env
+.env.*
+.git/
+data/
+out/
+.venv/
+.github/
+frontend/
+evals/
+tests/
+docs/
+scripts/
+stitch_pulsator_review_intelligence_dashboard/
+**/__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.db
+*.db-*

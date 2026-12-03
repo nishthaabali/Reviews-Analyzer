@@ -1,0 +1,157 @@
+{
+  "data": {
+    "theme": {
+      "theme_id": "T2",
+      "name": "App Performance & Execution",
+      "is_other": false,
+      "summary": "Issues with app lag, freezes, crashes, slow loading and incorrect order handling causing missed trades.",
+      "includes": [
+        "crashes",
+        "lag",
+        "freezes",
+        "wrong order execution"
+      ],
+      "excludes": [
+        "chart tool requests",
+        "withdrawal delays",
+        "brokerage fees",
+        "onboarding",
+        "support"
+      ],
+      "keywords": [
+        "crash",
+        "lag",
+        "freeze",
+        "order execution",
+        "performance",
+        "bug"
+      ],
+      "count": 184,
+      "share": 0.1604,
+      "avg_rating": 1.73,
+      "neg_share": 0.9891,
+      "note_rank": 1,
+      "availability": {}
+    },
+    "sentiment": {
+      "positive": 0,
+      "neutral": 2,
+      "negative": 182
+    },
+    "rating_distribution": {
+      "1": 125,
+      "2": 18,
+      "3": 17,
+      "4": 13,
+      "5": 11
+    },
+    "weekly": [
+      {
+        "week_id": "2026-W38",
+        "count": 26,
+        "share": 0.1818
+      },
+      {
+        "week_id": "2026-W39",
+        "count": 28,
+        "share": 0.1958
+      },
+      {
+        "week_id": "2026-W40",
+        "count": 9,
+        "share": 0.1111
+      },
+      {
+        "week_id": "2026-W41",
+        "count": 23,
+        "share": 0.1729
+      },
+      {
+        "week_id": "2026-W42",
+        "count": 16,
+        "share": 0.1538
+      },
+      {
+        "week_id": "2026-W43",
+        "count": 15,
+        "share": 0.1485
+      },
+      {
+        "week_id": "2026-W44",
+        "count": 27,
+        "share": 0.2126
+      },
+      {
+        "week_id": "2026-W45",
+        "count": 12,
+        "share": 0.129
+      },
+      {
+        "week_id": "2026-W46",
+        "count": 16,
+        "share": 0.128
+      },
+      {
+        "week_id": "2026-W47",
+        "count": 12,
+        "share": 0.1237
+      }
+    ],
+    "other_breakdown": null,
+    "positive_examples": [],
+    "negative_examples": [
+      {
+        "review_id": "e7b771973ca0349609f1a929def917303d14353a617357ad2ed720f7e846f3f8",
+        "source": "play_store",
+        "rating": 3,
+        "title": null,
+        "text": "Review e7b77197: 3★ negative.",
+        "date": "2026-09-18T09:17:06Z",
+        "week_id": "2026-W38",
+        "app_version": "18.17.3",
+        "thumbs_up": 1436,
+        "theme_id": "T2",
+        "theme_name": "App Performance & Execution",
+        "sentiment": "negative",
+        "pii_redacted": false
+      },
+      {
+        "review_id": "d9a782d338c78f500980bd8534f8e255644e1703f318da19c9ab18598f73dc59",
+        "source": "play_store",
+        "rating": 1,
+        "title": null,
+        "text": "Review d9a782d3: 1★ negative.",
+        "date": "2026-10-30T09:17:14Z",
+        "week_id": "2026-W44",
+        "app_version": "18.21.1",
+        "thumbs_up": 144,
+        "theme_id": "T2",
+        "theme_name": "App Performance & Execution",
+        "sentiment": "negative",
+        "pii_redacted": false
+      },
+      {
+        "review_id": "781c052fccb68809d6d7a9a6004599d2a9db5b40e663bca0db26f8fc09b1ad1e",
+        "source": "play_store",
+        "rating": 1,
+        "title": null,
+        "text": "Review 781c052f: 1★ negative.",
+        "date": "2026-09-18T03:17:32Z",
+        "week_id": "2026-W38",
+        "app_version": "18.17.3",
+        "thumbs_up": 126,
+        "theme_id": "T2",
+        "theme_name": "App Performance & Execution",
+        "sentiment": "negative",
+        "pii_redacted": false
+      }
+    ]
+  },
+  "meta": {
+    "request_id": "21bfc653bf4b4d23be4739b25ff240fb",
+    "generated_at": "2026-12-02T20:39:06.585681Z",
+    "timezone": "Asia/Kolkata",
+    "api_version": "v1",
+    "run_week": "2026-W48"
+  }
+}

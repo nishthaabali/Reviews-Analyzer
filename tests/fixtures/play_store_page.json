@@ -1,0 +1,41 @@
+[
+  {
+    "reviewId": "gp:AOqpTOFake0001",
+    "userName": "Fixture Person One",
+    "userImage": "https://play-lh.googleusercontent.com/a-/fixture-avatar-1",
+    "content": "Withdrawal to my bank took five days, support kept saying wait.",
+    "score": 1,
+    "thumbsUpCount": 12,
+    "reviewCreatedVersion": "8.91.1",
+    "at": 1795000000,
+    "replyContent": "Hi Fixture Person One, sorry for the trouble. Please write to support.",
+    "repliedAt": 1795003600,
+    "appVersion": "8.91.1"
+  },
+  {
+    "reviewId": "gp:AOqpTOFake0002",
+    "userName": "Fixture Person Two",
+    "userImage": "https://play-lh.googleusercontent.com/a-/fixture-avatar-2",
+    "content": "Clean UI and SIP setup is very easy. Love the app.",
+    "score": 5,
+    "thumbsUpCount": 0,
+    "reviewCreatedVersion": null,
+    "at": 1794900000,
+    "replyContent": null,
+    "repliedAt": null,
+    "appVersion": null
+  },
+  {
+    "reviewId": "gp:AOqpTOFake0003",
+    "userName": "Fixture Person Three",
+    "userImage": "https://play-lh.googleusercontent.com/a-/fixture-avatar-3",
+    "content": null,
+    "score": 3,
+    "thumbsUpCount": null,
+    "reviewCreatedVersion": "8.90.0",
+    "at": 1794800000,
+    "replyContent": null,
+    "repliedAt": null,
+    "appVersion": "8.90.0"
+  }
+]

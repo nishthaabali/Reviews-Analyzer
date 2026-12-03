@@ -1,0 +1,116 @@
+# Weekly review analysis: the schedule's clock (implementation-plan D14). It only asks the
+# Railway API to start the current week's run; the analysis runs on Railway, which decides
+# the week, the window, idempotency and delivery (POST /api/v1/schedule/trigger).
+# Keep the trigger cron lines in step with config.yaml -> schedule: (Monday 09:00 IST, then
+# every 3 h for 3 days). tests/test_trigger.py fails if they drift apart.
+name: weekly-analysis
+
+on:
+  schedule:
+    - cron: "30 3,6,9,12,15,18,21 * * 1"     # Mon 09:00 IST, then every 3 h
+    - cron: "30 0,3,6,9,12,15,18,21 * * 2,3" # Tue-Wed, every 3 h
+    - cron: "30 0 * * 4"                     # Thu, the last retry (the window ends 09:00 IST)
+    - cron: "0 4 * * 4"                      # Thu 09:30 IST: completion check
+  workflow_dispatch:                         # manual trigger (same rules: the server decides)
+
+permissions: {}                              # the jobs need no GitHub token scopes
+
+concurrency:
+  group: weekly-analysis
+  cancel-in-progress: false
+
+jobs:
+  trigger:
+    if: github.event.schedule != '0 4 * * 4'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: production
+    steps:
+      - name: Ask the API to start this week's analysis
+        env:
+          API: ${{ vars.PULSE_API_URL }}
+          TOKEN: ${{ secrets.PULSE_ADMIN_TOKEN }}
+        run: |
+          # Retries cover a Railway redeploy (connection refused, 5xx) but not a bad token or
+          # URL (4xx), which fail at once (O3).
+          body=$(curl -sS --fail-with-body --retry 6 --retry-delay 30 --retry-connrefused \
+            --max-time 30 -X POST -H "Authorization: Bearer $TOKEN" \
+            "$API/api/v1/schedule/trigger")
+          echo "$body"
+          { echo "### Schedule trigger"; echo '```json'; echo "$body"; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+
+  completion-check:
+    if: github.event.schedule == '0 4 * * 4'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: production
+    steps:
+      - name: Fail (and notify) unless this week is finalised AND delivered
+        env:
+          API: ${{ vars.PULSE_API_URL }}
+          TOKEN: ${{ secrets.PULSE_ADMIN_TOKEN }}
+        shell: python
+        run: |
+          # Complete = finalised (the delivery route answers 200, not 404) AND the Doc is
+          # "generated" AND the email is "drafted". /status's "completed" alone means only
+          # "finalised", which happens before delivery (C2). Standard library only.
+          import json, os, sys, time, urllib.error, urllib.request
+
+          API = os.environ["API"].rstrip("/")
+          TOKEN = os.environ["TOKEN"]
+          DELAY = float(os.environ.get("RETRY_DELAY", "30"))
+          SUMMARY = os.environ.get("GITHUB_STEP_SUMMARY")
+
+          def get(path, auth=False):
+              """(HTTP status, JSON body). Retries connection errors and 5xx, not 4xx."""
+              headers = {"Authorization": f"Bearer {TOKEN}"} if auth else {}
+              request = urllib.request.Request(API + path, headers=headers)
+              for attempt in range(7):
+                  try:
+                      with urllib.request.urlopen(request, timeout=30) as reply:
+                          return reply.status, json.load(reply)
+                  except urllib.error.HTTPError as exc:
+                      if exc.code < 500 or attempt == 6:
+                          try:
+                              return exc.code, json.load(exc)
+                          except ValueError:
+                              return exc.code, {}
+                  except (urllib.error.URLError, OSError):
+                      if attempt == 6:
+                          raise
+                  time.sleep(DELAY)
+
+          def summary(text):
+              if SUMMARY:
+                  with open(SUMMARY, "a", encoding="utf-8") as fh:
+                      fh.write(text + "\n")
+
+          def fail(message):
+              print(f"::error::{message}")
+              sys.exit(1)
+
+          code, status = get("/api/v1/status")
+          if code != 200:
+              fail(f"GET /status returned HTTP {code}")
+          week = status["data"]["current"]["run_week"]
+          state = status["data"]["current"]["state"]
+          code, delivery = get(f"/api/v1/analyses/{week}/report/delivery", auth=True)
+          if code == 404:
+              fail(
+                  f"{week} is not finalised (dashboard state '{state}'). "
+                  f"Run 'pulse status --week {week}' (README section 6)."
+              )
+          if code != 200:
+              fail(f"delivery status returned HTTP {code}")
+          doc = delivery["data"]["doc"]["status"]
+          email = delivery["data"]["email"]["status"]
+          print(f"{week}: state={state} doc={doc} email={email}")
+          summary(f"### {week}\nstate={state}, doc={doc}, email={email}")
+          if doc != "generated" or email != "drafted":
+              fail(
+                  f"{week} is finalised but not delivered (doc={doc}, email={email}). "
+                  "unknown: check the Doc or Gmail Drafts, then --confirm-append / "
+                  f"--confirm-draft; failed: pulse deliver --week {week}; pending: still "
+                  "delivering."
+              )
+          print(f"{week} is complete.")

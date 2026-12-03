@@ -1,0 +1,21 @@
+# Railway config as code (deployment-plan.md §3.5). Railway marks these files deprecated in
+# favour of "Infrastructure as Code"; they keep working until 2027-01-01. Move the settings
+# before then. Volumes, replicas and Serverless can't be declared here: set them in the
+# dashboard (volume at /data, 1 replica, Serverless off).
+
+[build]
+builder = "DOCKERFILE"
+dockerfilePath = "Dockerfile"
+# Editing the workflow (.github/**) or the dashboard (frontend/**) doesn't redeploy the API.
+watchPatterns = ["src/**", "config.yaml", "pyproject.toml", "Dockerfile", "railway.toml"]
+
+[deploy]
+healthcheckPath = "/api/v1/health"
+healthcheckTimeout = 120
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 5
+# Time between SIGTERM and SIGKILL (R3): the server stops the job worker (up to 30 s), which
+# interrupts the running `pulse` subprocess (SIGINT, then SIGTERM after 10 s) so it saves its
+# result and releases the lease; the job is re-queued without using its one automatic resume.
+drainingSeconds = 60
+# overlapSeconds is deliberately not set: two containers must never share the SQLite volume.
